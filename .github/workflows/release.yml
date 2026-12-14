@@ -51,7 +51,7 @@ jobs:
     name: Snapshot pre-release (next)
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
-    environment: npm-prerelease
+    environment: npm
     concurrency:
       group: prerelease-${{ github.ref }}
       cancel-in-progress: false
