@@ -85,13 +85,13 @@ describe("Widget methods", () => {
 
     test("sets title alongside other options", () => {
       const frame = widget._createFrame({
-        title: "Program Widget",
+        title: "Rewards program widget",
         minWidth: "200px",
         maxWidth: "500px",
         initialHeight: 300,
       });
 
-      expect(frame.title).toBe("Program Widget");
+      expect(frame.title).toBe("Rewards program widget");
       expect(frame.style.minWidth).toBe("200px");
       expect(frame.style.maxWidth).toBe("500px");
       expect(frame.height).toBe("300");

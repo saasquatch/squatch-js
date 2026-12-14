@@ -345,6 +345,46 @@ describe("methods", () => {
       expect(iframe).not.toBeNull();
       expect(iframe!.style.height).toBe("350px");
     });
+    test.each([
+      {
+        name: "custom title",
+        widgetConfig: { values: { brandingConfig: { title: "My Rewards" } } },
+        expected: "My Rewards",
+      },
+      {
+        name: "missing brandingConfig",
+        widgetConfig: undefined,
+        expected: "Rewards program widget",
+      },
+      {
+        name: "omitted title",
+        widgetConfig: { values: { brandingConfig: {} } },
+        expected: "Rewards program widget",
+      },
+      {
+        name: "empty title",
+        widgetConfig: { values: { brandingConfig: { title: "" } } },
+        expected: "Rewards program widget",
+      },
+    ])("iframe title: $name", async ({ widgetConfig: wc, expected }) => {
+      const config = widgetConfig();
+      const titledWidget = new PopupWidget({
+        ...config,
+        context: { ...config.context, widgetConfig: wc },
+      });
+
+      vi.spyOn(titledWidget, "_initialiseCTA").mockImplementation(() => {});
+      vi.spyOn(
+        PopupWidget.prototype as any,
+        "_setupResizeHandler",
+      ).mockImplementation(() => {});
+
+      await titledWidget.load();
+
+      const iframe = document.body.querySelector("dialog iframe");
+      expect(iframe).toBeInstanceOf(HTMLIFrameElement);
+      expect((iframe as HTMLIFrameElement).title).toBe(expected);
+    });
     test("cloudinary preconnect links are always present", async () => {
       const mockCTA = vi
         .spyOn(widget, "_initialiseCTA")
