@@ -163,6 +163,7 @@ export default abstract class Widget {
     frame["squatchJsApi"] = this;
     frame.id = "squatchFrame";
     frame.width = "100%";
+    frame.title = options?.title || "Rewards program widget";
 
     frame.src = "about:blank";
     frame.scrolling = "no";
@@ -179,9 +180,6 @@ export default abstract class Widget {
     }
     if (options?.initialHeight) {
       frame.height = String(options.initialHeight);
-    }
-    if (options?.title) {
-      frame.title = options.title;
     }
 
     return frame;

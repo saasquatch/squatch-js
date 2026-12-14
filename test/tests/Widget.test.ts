@@ -71,27 +71,25 @@ describe("Widget methods", () => {
       expect(frame.getAttribute("title")).toBe("Referral Program");
     });
 
-    test("does not set a title attribute when omitted", () => {
-      const frame = widget._createFrame();
+    test.each([
+      { name: "options omitted", options: undefined },
+      { name: "title omitted", options: {} },
+      { name: "title empty", options: { title: "" } },
+    ])("defaults the iframe title when $name", ({ options }) => {
+      const frame = widget._createFrame(options);
 
-      expect(frame.hasAttribute("title")).toBe(false);
-    });
-
-    test("does not set a title attribute when empty", () => {
-      const frame = widget._createFrame({ title: "" });
-
-      expect(frame.hasAttribute("title")).toBe(false);
+      expect(frame.title).toBe("Rewards program widget");
     });
 
     test("sets title alongside other options", () => {
       const frame = widget._createFrame({
-        title: "Rewards program widget",
+        title: "Referral Program",
         minWidth: "200px",
         maxWidth: "500px",
         initialHeight: 300,
       });
 
-      expect(frame.title).toBe("Rewards program widget");
+      expect(frame.title).toBe("Referral Program");
       expect(frame.style.minWidth).toBe("200px");
       expect(frame.style.maxWidth).toBe("500px");
       expect(frame.height).toBe("300");

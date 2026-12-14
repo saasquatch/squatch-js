@@ -36,13 +36,12 @@ export default class EmbedWidget extends Widget {
     const sizes = brandingConfig?.widgetSize?.embeddedWidgets;
     const maxWidth = sizes?.maxWidth ? formatWidth(sizes.maxWidth) : "";
     const minWidth = sizes?.minWidth ? formatWidth(sizes.minWidth) : "";
-    const title = brandingConfig?.title || "Rewards program widget";
 
     const frame = this._createFrame({
       minWidth,
       maxWidth,
       initialHeight,
-      title,
+      title: brandingConfig?.title,
     });
     const element = this._findElement();
 

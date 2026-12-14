@@ -93,10 +93,9 @@ export default class PopupWidget extends Widget {
   async load() {
     const brandingConfig = this.context.widgetConfig?.values?.brandingConfig;
     const initialHeight = brandingConfig?.loadingHeight || 500;
-    const title = brandingConfig?.title || "Rewards program widget";
     const hasMintComponents = this.content?.includes("mint-components");
 
-    const frame = this._createFrame({ title });
+    const frame = this._createFrame({ title: brandingConfig?.title });
     frame.style.height = initialHeight + "px";
     this._initialiseCTA();
 
