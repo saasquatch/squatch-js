@@ -263,4 +263,5 @@ export interface BrandingConfiguration {
       };
     };
   };
+  title?: string;
 }

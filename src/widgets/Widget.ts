@@ -157,6 +157,7 @@ export default abstract class Widget {
     minWidth?: string;
     maxWidth?: string;
     initialHeight?: string | number;
+    title?: string;
   }) {
     const frame = document.createElement("iframe");
     frame["squatchJsApi"] = this;
@@ -178,6 +179,9 @@ export default abstract class Widget {
     }
     if (options?.initialHeight) {
       frame.height = String(options.initialHeight);
+    }
+    if (options?.title) {
+      frame.title = options.title;
     }
 
     return frame;

@@ -63,6 +63,41 @@ describe("Widget methods", () => {
     expect(frame["squatchJsApi"]).toBeInstanceOf(TestWidget);
   });
 
+  describe("_createFrame title", () => {
+    test("sets the iframe title when provided", () => {
+      const frame = widget._createFrame({ title: "Referral Program" });
+
+      expect(frame.title).toBe("Referral Program");
+      expect(frame.getAttribute("title")).toBe("Referral Program");
+    });
+
+    test("does not set a title attribute when omitted", () => {
+      const frame = widget._createFrame();
+
+      expect(frame.hasAttribute("title")).toBe(false);
+    });
+
+    test("does not set a title attribute when empty", () => {
+      const frame = widget._createFrame({ title: "" });
+
+      expect(frame.hasAttribute("title")).toBe(false);
+    });
+
+    test("sets title alongside other options", () => {
+      const frame = widget._createFrame({
+        title: "Program Widget",
+        minWidth: "200px",
+        maxWidth: "500px",
+        initialHeight: 300,
+      });
+
+      expect(frame.title).toBe("Program Widget");
+      expect(frame.style.minWidth).toBe("200px");
+      expect(frame.style.maxWidth).toBe("500px");
+      expect(frame.height).toBe("300");
+    });
+  });
+
   describe("_findElement", () => {
     test("no container, has default element", () => {
       document.body.innerHTML = `<div id="squatchembed"></div>`;
