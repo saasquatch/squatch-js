@@ -74,11 +74,27 @@ describe("Widget methods", () => {
     test.each([
       { name: "options omitted", options: undefined },
       { name: "title omitted", options: {} },
-      { name: "title empty", options: { title: "" } },
-    ])("defaults the iframe title when $name", ({ options }) => {
+    ])("falls back to the widget type when $name", ({ options }) => {
       const frame = widget._createFrame(options);
 
-      expect(frame.title).toBe("Rewards program widget");
+      expect(frame.title).toBe("ir-tester");
+    });
+
+    test("keeps an explicitly empty title", () => {
+      const frame = widget._createFrame({ title: "" });
+
+      expect(frame.title).toBe("");
+    });
+
+    test.each([
+      { type: "w/ir-tester", expected: "ir-tester" },
+      { type: "p/program/w/referrer", expected: "referrer" },
+      { type: "REFERRER_WIDGET", expected: "REFERRER_WIDGET" },
+      { type: "", expected: "" },
+    ])("_fallbackTitle for type '$type'", ({ type, expected }) => {
+      widget.type = type;
+
+      expect(widget._fallbackTitle()).toBe(expected);
     });
 
     test("sets title alongside other options", () => {

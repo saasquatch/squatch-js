@@ -1,8 +1,8 @@
 // @ts-check
-import { debug } from "../utils/logger";
 import AnalyticsApi, { SQHDetails } from "../api/AnalyticsApi";
 import WidgetApi from "../api/WidgetApi";
 import { EngagementMedium, WidgetContext, WidgetType } from "../types";
+import { debug } from "../utils/logger";
 import { isObject } from "../utils/validate";
 
 /** @hidden */
@@ -153,6 +153,10 @@ export default abstract class Widget {
     return element;
   }
 
+  _fallbackTitle() {
+    return (this.type || "").split("/").pop() ?? "";
+  }
+
   _createFrame(options?: {
     minWidth?: string;
     maxWidth?: string;
@@ -163,7 +167,7 @@ export default abstract class Widget {
     frame["squatchJsApi"] = this;
     frame.id = "squatchFrame";
     frame.width = "100%";
-    frame.title = options?.title || "Rewards program widget";
+    frame.title = options?.title ?? this._fallbackTitle();
 
     frame.src = "about:blank";
     frame.scrolling = "no";

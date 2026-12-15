@@ -305,17 +305,17 @@ describe("methods", () => {
       {
         name: "missing widgetConfig",
         widgetConfig: undefined,
-        expected: "Rewards program widget",
+        expected: "widget-type",
       },
       {
         name: "omitted title",
         widgetConfig: { values: {} },
-        expected: "Rewards program widget",
+        expected: "widget-type",
       },
       {
         name: "empty title",
         widgetConfig: { values: { title: "" } },
-        expected: "Rewards program widget",
+        expected: "",
       },
     ])("iframe title: $name", async ({ widgetConfig: wc, expected }) => {
       const div = document.createElement("div");
