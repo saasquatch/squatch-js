@@ -348,22 +348,22 @@ describe("methods", () => {
     test.each([
       {
         name: "custom title",
-        widgetConfig: { values: { brandingConfig: { title: "My Rewards" } } },
+        widgetConfig: { values: { title: "My Rewards" } },
         expected: "My Rewards",
       },
       {
-        name: "missing brandingConfig",
+        name: "missing widgetConfig",
         widgetConfig: undefined,
         expected: "Rewards program widget",
       },
       {
         name: "omitted title",
-        widgetConfig: { values: { brandingConfig: {} } },
+        widgetConfig: { values: {} },
         expected: "Rewards program widget",
       },
       {
         name: "empty title",
-        widgetConfig: { values: { brandingConfig: { title: "" } } },
+        widgetConfig: { values: { title: "" } },
         expected: "Rewards program widget",
       },
     ])("iframe title: $name", async ({ widgetConfig: wc, expected }) => {
