@@ -46,6 +46,7 @@ export interface WidgetConfig {
 export interface WidgetValueConfig {
   values: {
     brandingConfig?: BrandingConfiguration;
+    title?: string;
     meta?: {
       dependencies?: Array<{ package: string; version: string }>;
     };
@@ -263,5 +264,4 @@ export interface BrandingConfiguration {
       };
     };
   };
-  title?: string;
 }
