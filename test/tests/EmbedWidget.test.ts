@@ -315,7 +315,12 @@ describe("methods", () => {
       {
         name: "empty title",
         widgetConfig: { values: { title: "" } },
-        expected: "",
+        expected: "widget-type",
+      },
+      {
+        name: "whitespace-only title",
+        widgetConfig: { values: { title: "   " } },
+        expected: "widget-type",
       },
     ])("iframe title: $name", async ({ widgetConfig: wc, expected }) => {
       const div = document.createElement("div");

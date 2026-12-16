@@ -167,7 +167,7 @@ export default abstract class Widget {
     frame["squatchJsApi"] = this;
     frame.id = "squatchFrame";
     frame.width = "100%";
-    frame.title = options?.title ?? this._fallbackTitle();
+    frame.title = options?.title?.trim() || this._fallbackTitle();
 
     frame.src = "about:blank";
     frame.scrolling = "no";

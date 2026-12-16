@@ -74,16 +74,18 @@ describe("Widget methods", () => {
     test.each([
       { name: "options omitted", options: undefined },
       { name: "title omitted", options: {} },
+      { name: "title empty", options: { title: "" } },
+      { name: "title whitespace-only", options: { title: "   \n\t" } },
     ])("falls back to the widget type when $name", ({ options }) => {
       const frame = widget._createFrame(options);
 
       expect(frame.title).toBe("ir-tester");
     });
 
-    test("keeps an explicitly empty title", () => {
-      const frame = widget._createFrame({ title: "" });
+    test("trims surrounding whitespace from a provided title", () => {
+      const frame = widget._createFrame({ title: "  Referral Program  " });
 
-      expect(frame.title).toBe("");
+      expect(frame.title).toBe("Referral Program");
     });
 
     test.each([
