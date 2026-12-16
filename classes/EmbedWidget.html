@@ -30,7 +30,7 @@
 <ul class="tsd-hierarchy">
 <li><span class="target">EmbedWidget</span></li></ul></li></ul></section><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/93c36f7/src/widgets/EmbedWidget.ts#L22">src/widgets/EmbedWidget.ts:22</a></li></ul></aside>
+<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/5598adc/src/widgets/EmbedWidget.ts#L22">src/widgets/EmbedWidget.ts:22</a></li></ul></aside>
 <section class="tsd-panel-group tsd-index-group">
 <section class="tsd-panel tsd-index-panel">
 <details class="tsd-index-content tsd-index-accordion" open><summary class="tsd-accordion-summary tsd-index-summary">
@@ -47,6 +47,7 @@
 <a href="EmbedWidget.html#content" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-1024"></use></svg><span>content</span></a>
 <a href="EmbedWidget.html#context" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-1024"></use></svg><span>context</span></a>
 <a href="EmbedWidget.html#hide" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-1024"></use></svg><span>hide</span></a>
+<a href="EmbedWidget.html#iframeTitle" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-1024"></use></svg><span>iframe<wbr/>Title?</span></a>
 <a href="EmbedWidget.html#loadEventListener" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-1024"></use></svg><span>load<wbr/>Event<wbr/>Listener</span></a>
 <a href="EmbedWidget.html#npmCdn" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-1024"></use></svg><span>npm<wbr/>Cdn</span></a>
 <a href="EmbedWidget.html#show" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-1024"></use></svg><span>show</span></a>
@@ -56,6 +57,7 @@
 <section class="tsd-index-section">
 <h3 class="tsd-index-heading">Methods</h3>
 <div class="tsd-index-list"><a href="EmbedWidget.html#_createFrame" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><g id="icon-2048"><rect fill="var(--color-icon-background)" stroke="#FF4DB8" stroke-width="1.5" x="1" y="1" width="22" height="22" rx="12"></rect><path d="M9.162 16V7.24H10.578L11.514 10.072C11.602 10.328 11.674 10.584 11.73 10.84C11.794 11.088 11.842 11.28 11.874 11.416C11.906 11.28 11.954 11.088 12.018 10.84C12.082 10.584 12.154 10.324 12.234 10.06L13.122 7.24H14.538V16H13.482V12.82C13.482 12.468 13.49 12.068 13.506 11.62C13.53 11.172 13.558 10.716 13.59 10.252C13.622 9.78 13.654 9.332 13.686 8.908C13.726 8.476 13.762 8.1 13.794 7.78L12.366 12.16H11.334L9.894 7.78C9.934 8.092 9.97 8.456 10.002 8.872C10.042 9.28 10.078 9.716 10.11 10.18C10.142 10.636 10.166 11.092 10.182 11.548C10.206 12.004 10.218 12.428 10.218 12.82V16H9.162Z" fill="var(--color-text)"></path></g></svg><span>_create<wbr/>Frame</span></a>
+<a href="EmbedWidget.html#_fallbackTitle" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-2048"></use></svg><span>_fallback<wbr/>Title</span></a>
 <a href="EmbedWidget.html#_findElement" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-2048"></use></svg><span>_find<wbr/>Element</span></a>
 <a href="EmbedWidget.html#_findFrame" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-2048"></use></svg><span>_find<wbr/>Frame</span></a>
 <a href="EmbedWidget.html#close" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-2048"></use></svg><span>close</span></a>
@@ -80,7 +82,7 @@
 <h4 class="tsd-returns-title">Returns <a href="EmbedWidget.html" class="tsd-signature-type tsd-kind-class">EmbedWidget</a></h4><aside class="tsd-sources">
 <p>Overrides Widget.constructor</p>
 <ul>
-<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/93c36f7/src/widgets/EmbedWidget.ts#L23">src/widgets/EmbedWidget.ts:23</a></li></ul></aside></li></ul></section></section>
+<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/5598adc/src/widgets/EmbedWidget.ts#L23">src/widgets/EmbedWidget.ts:23</a></li></ul></aside></li></ul></section></section>
 <section class="tsd-panel-group tsd-member-group">
 <h2>Properties</h2>
 <section class="tsd-panel tsd-member tsd-is-inherited"><a id="analyticsApi" class="tsd-anchor"></a>
@@ -88,25 +90,25 @@
 <div class="tsd-signature"><span class="tsd-kind-property">analytics<wbr/>Api</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type ">default</span></div><aside class="tsd-sources">
 <p>Inherited from Widget.analyticsApi</p>
 <ul>
-<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/93c36f7/src/widgets/Widget.ts#L56">src/widgets/Widget.ts:56</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/5598adc/src/widgets/Widget.ts#L57">src/widgets/Widget.ts:57</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited"><a id="container" class="tsd-anchor"></a>
 <h3 class="tsd-anchor-link"><span>container</span><a href="#container" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24"><use href="#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">container</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">undefined</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">null</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type ">HTMLElement</span></div><aside class="tsd-sources">
 <p>Inherited from Widget.container</p>
 <ul>
-<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/93c36f7/src/widgets/Widget.ts#L60">src/widgets/Widget.ts:60</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/5598adc/src/widgets/Widget.ts#L61">src/widgets/Widget.ts:61</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited"><a id="content" class="tsd-anchor"></a>
 <h3 class="tsd-anchor-link"><span>content</span><a href="#content" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24"><use href="#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">content</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <p>Inherited from Widget.content</p>
 <ul>
-<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/93c36f7/src/widgets/Widget.ts#L55">src/widgets/Widget.ts:55</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/5598adc/src/widgets/Widget.ts#L56">src/widgets/Widget.ts:56</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited"><a id="context" class="tsd-anchor"></a>
 <h3 class="tsd-anchor-link"><span>context</span><a href="#context" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24"><use href="#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">context</span><span class="tsd-signature-symbol">:</span> <a href="../types/WidgetContext.html" class="tsd-signature-type tsd-kind-type-alias">WidgetContext</a></div><aside class="tsd-sources">
 <p>Inherited from Widget.context</p>
 <ul>
-<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/93c36f7/src/widgets/Widget.ts#L58">src/widgets/Widget.ts:58</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/5598adc/src/widgets/Widget.ts#L59">src/widgets/Widget.ts:59</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member"><a id="hide" class="tsd-anchor"></a>
 <h3 class="tsd-anchor-link"><span>hide</span><a href="#hide" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24"><use href="#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">hide</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> = ...</span></div>
@@ -119,19 +121,25 @@
 <li class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4></li></ul></li></ul></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/93c36f7/src/widgets/EmbedWidget.ts#L208">src/widgets/EmbedWidget.ts:208</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/5598adc/src/widgets/EmbedWidget.ts#L208">src/widgets/EmbedWidget.ts:208</a></li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited"><a id="iframeTitle" class="tsd-anchor"></a>
+<h3 class="tsd-anchor-link"><code class="tsd-tag ts-flagOptional">Optional</code> <span>iframe<wbr/>Title</span><a href="#iframeTitle" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24"><use href="#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">iframe<wbr/>Title</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<p>Inherited from Widget.iframeTitle</p>
+<ul>
+<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/5598adc/src/widgets/Widget.ts#L62">src/widgets/Widget.ts:62</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited"><a id="loadEventListener" class="tsd-anchor"></a>
 <h3 class="tsd-anchor-link"><span>load<wbr/>Event<wbr/>Listener</span><a href="#loadEventListener" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24"><use href="#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">load<wbr/>Event<wbr/>Listener</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">null</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type ">EventListener</span><span class="tsd-signature-symbol"> = null</span></div><aside class="tsd-sources">
 <p>Inherited from Widget.loadEventListener</p>
 <ul>
-<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/93c36f7/src/widgets/Widget.ts#L61">src/widgets/Widget.ts:61</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/5598adc/src/widgets/Widget.ts#L63">src/widgets/Widget.ts:63</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited"><a id="npmCdn" class="tsd-anchor"></a>
 <h3 class="tsd-anchor-link"><span>npm<wbr/>Cdn</span><a href="#npmCdn" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24"><use href="#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">npm<wbr/>Cdn</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <p>Inherited from Widget.npmCdn</p>
 <ul>
-<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/93c36f7/src/widgets/Widget.ts#L59">src/widgets/Widget.ts:59</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/5598adc/src/widgets/Widget.ts#L60">src/widgets/Widget.ts:60</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member"><a id="show" class="tsd-anchor"></a>
 <h3 class="tsd-anchor-link"><span>show</span><a href="#show" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24"><use href="#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">show</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> = ...</span></div>
@@ -147,19 +155,19 @@
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4>
 <div class="tsd-comment tsd-typography"></div></li></ul></li></ul></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/93c36f7/src/widgets/EmbedWidget.ts#L207">src/widgets/EmbedWidget.ts:207</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/5598adc/src/widgets/EmbedWidget.ts#L207">src/widgets/EmbedWidget.ts:207</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited"><a id="type" class="tsd-anchor"></a>
 <h3 class="tsd-anchor-link"><span>type</span><a href="#type" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24"><use href="#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">type</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <p>Inherited from Widget.type</p>
 <ul>
-<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/93c36f7/src/widgets/Widget.ts#L54">src/widgets/Widget.ts:54</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/5598adc/src/widgets/Widget.ts#L55">src/widgets/Widget.ts:55</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited"><a id="widgetApi" class="tsd-anchor"></a>
 <h3 class="tsd-anchor-link"><span>widget<wbr/>Api</span><a href="#widgetApi" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24"><use href="#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">widget<wbr/>Api</span><span class="tsd-signature-symbol">:</span> <a href="WidgetApi.html" class="tsd-signature-type tsd-kind-class">WidgetApi</a></div><aside class="tsd-sources">
 <p>Inherited from Widget.widgetApi</p>
 <ul>
-<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/93c36f7/src/widgets/Widget.ts#L57">src/widgets/Widget.ts:57</a></li></ul></aside></section></section>
+<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/5598adc/src/widgets/Widget.ts#L58">src/widgets/Widget.ts:58</a></li></ul></aside></section></section>
 <section class="tsd-panel-group tsd-member-group">
 <h2>Methods</h2>
 <section class="tsd-panel tsd-member tsd-is-inherited"><a id="_createFrame" class="tsd-anchor"></a>
@@ -182,7 +190,16 @@
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type ">HTMLIFrameElement</span></h4><aside class="tsd-sources">
 <p>Inherited from Widget._createFrame</p>
 <ul>
-<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/93c36f7/src/widgets/Widget.ts#L156">src/widgets/Widget.ts:156</a></li></ul></aside></li></ul></section>
+<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/5598adc/src/widgets/Widget.ts#L163">src/widgets/Widget.ts:163</a></li></ul></aside></li></ul></section>
+<section class="tsd-panel tsd-member tsd-is-inherited"><a id="_fallbackTitle" class="tsd-anchor"></a>
+<h3 class="tsd-anchor-link"><span>_fallback<wbr/>Title</span><a href="#_fallbackTitle" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24"><use href="#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures tsd-is-inherited">
+<li class="tsd-signature tsd-anchor-link" id="_fallbackTitle._fallbackTitle-1"><span class="tsd-kind-call-signature">_fallback<wbr/>Title</span><span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><a href="#_fallbackTitle._fallbackTitle-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24"><use href="#icon-anchor"></use></svg></a></li>
+<li class="tsd-description">
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><aside class="tsd-sources">
+<p>Inherited from Widget._fallbackTitle</p>
+<ul>
+<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/5598adc/src/widgets/Widget.ts#L159">src/widgets/Widget.ts:159</a></li></ul></aside></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited"><a id="_findElement" class="tsd-anchor"></a>
 <h3 class="tsd-anchor-link"><span>_find<wbr/>Element</span><a href="#_findElement" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24"><use href="#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -191,7 +208,7 @@
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type ">HTMLElement</span></h4><aside class="tsd-sources">
 <p>Inherited from Widget._findElement</p>
 <ul>
-<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/93c36f7/src/widgets/Widget.ts#L119">src/widgets/Widget.ts:119</a></li></ul></aside></li></ul></section>
+<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/5598adc/src/widgets/Widget.ts#L122">src/widgets/Widget.ts:122</a></li></ul></aside></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited"><a id="_findFrame" class="tsd-anchor"></a>
 <h3 class="tsd-anchor-link"><span>_find<wbr/>Frame</span><a href="#_findFrame" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24"><use href="#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -200,7 +217,7 @@
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">null</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type ">HTMLIFrameElement</span></h4><aside class="tsd-sources">
 <p>Inherited from Widget._findFrame</p>
 <ul>
-<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/93c36f7/src/widgets/Widget.ts#L186">src/widgets/Widget.ts:186</a></li></ul></aside></li></ul></section>
+<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/5598adc/src/widgets/Widget.ts#L196">src/widgets/Widget.ts:196</a></li></ul></aside></li></ul></section>
 <section class="tsd-panel tsd-member"><a id="close" class="tsd-anchor"></a>
 <h3 class="tsd-anchor-link"><span>close</span><a href="#close" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24"><use href="#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -208,7 +225,7 @@
 <li class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/93c36f7/src/widgets/EmbedWidget.ts#L176">src/widgets/EmbedWidget.ts:176</a></li></ul></aside></li></ul></section>
+<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/5598adc/src/widgets/EmbedWidget.ts#L176">src/widgets/EmbedWidget.ts:176</a></li></ul></aside></li></ul></section>
 <section class="tsd-panel tsd-member"><a id="load" class="tsd-anchor"></a>
 <h3 class="tsd-anchor-link"><span>load</span><a href="#load" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24"><use href="#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -217,7 +234,7 @@
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type ">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
 <p>Overrides Widget.load</p>
 <ul>
-<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/93c36f7/src/widgets/EmbedWidget.ts#L31">src/widgets/EmbedWidget.ts:31</a></li></ul></aside></li></ul></section>
+<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/5598adc/src/widgets/EmbedWidget.ts#L31">src/widgets/EmbedWidget.ts:31</a></li></ul></aside></li></ul></section>
 <section class="tsd-panel tsd-member"><a id="open" class="tsd-anchor"></a>
 <h3 class="tsd-anchor-link"><span>open</span><a href="#open" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24"><use href="#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -228,7 +245,7 @@
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4>
 <div class="tsd-comment tsd-typography"></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/93c36f7/src/widgets/EmbedWidget.ts#L153">src/widgets/EmbedWidget.ts:153</a></li></ul></aside></li></ul></section>
+<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/5598adc/src/widgets/EmbedWidget.ts#L153">src/widgets/EmbedWidget.ts:153</a></li></ul></aside></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited"><a id="reload" class="tsd-anchor"></a>
 <h3 class="tsd-anchor-link"><span>reload</span><a href="#reload" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24"><use href="#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -254,7 +271,7 @@ Primarily for Classic widgets with registration</p>
 <div class="tsd-comment tsd-typography"></div><aside class="tsd-sources">
 <p>Inherited from Widget.reload</p>
 <ul>
-<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/93c36f7/src/widgets/Widget.ts#L370">src/widgets/Widget.ts:370</a></li></ul></aside></li></ul></section></section></div>
+<li>Defined in <a href="https://github.com/saasquatch/squatch-js/blob/5598adc/src/widgets/Widget.ts#L380">src/widgets/Widget.ts:380</a></li></ul></aside></li></ul></section></section></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">
@@ -278,12 +295,14 @@ Primarily for Classic widgets with registration</p>
 <li><a href="#content" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-1024"></use></svg><span>content</span></a></li>
 <li><a href="#context" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-1024"></use></svg><span>context</span></a></li>
 <li><a href="#hide" class=""><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-1024"></use></svg><span>hide</span></a></li>
+<li><a href="#iframeTitle" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-1024"></use></svg><span>iframe<wbr/>Title</span></a></li>
 <li><a href="#loadEventListener" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-1024"></use></svg><span>load<wbr/>Event<wbr/>Listener</span></a></li>
 <li><a href="#npmCdn" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-1024"></use></svg><span>npm<wbr/>Cdn</span></a></li>
 <li><a href="#show" class=""><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-1024"></use></svg><span>show</span></a></li>
 <li><a href="#type" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-1024"></use></svg><span>type</span></a></li>
 <li><a href="#widgetApi" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-1024"></use></svg><span>widget<wbr/>Api</span></a></li>
 <li><a href="#_createFrame" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-2048"></use></svg><span>_create<wbr/>Frame</span></a></li>
+<li><a href="#_fallbackTitle" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-2048"></use></svg><span>_fallback<wbr/>Title</span></a></li>
 <li><a href="#_findElement" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-2048"></use></svg><span>_find<wbr/>Element</span></a></li>
 <li><a href="#_findFrame" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-2048"></use></svg><span>_find<wbr/>Frame</span></a></li>
 <li><a href="#close" class=""><svg class="tsd-kind-icon" viewBox="0 0 24 24"><use href="#icon-2048"></use></svg><span>close</span></a></li>
