@@ -89,6 +89,28 @@ describe("DeclarativeWidget", () => {
         expect(widgetArgs["container"]).toBe(widget);
       }
     );
+    test.each([
+      { attr: "Referral program", expected: "Referral program" },
+      { attr: null, expected: undefined },
+    ])("passes iframe-title attribute '$attr' to the widget", async (args) => {
+      const widget = new Test();
+      widget.setAttribute("widget", "w/test-widget");
+      if (args.attr !== null) widget.setAttribute("iframe-title", args.attr);
+      vi.spyOn(widget, "renderPasswordlessVariant").mockImplementation(
+        async () =>
+          widget["_setWidget"](
+            { template: "asdf", widgetConfig: undefined as any },
+            { type: "passwordless" },
+          ),
+      );
+
+      await widget.getWidgetInstance();
+
+      expect(widget.iframeTitle).toBe(args.expected);
+      // @ts-ignore
+      const widgetArgs = PopupWidget.mock.calls.at(-1)[0];
+      expect(widgetArgs["iframeTitle"]).toBe(args.expected);
+    });
   });
   describe("renderUserUpsertVariant", () => {
     test("no user information in token", async () => {

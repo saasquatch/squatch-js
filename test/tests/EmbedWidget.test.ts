@@ -296,6 +296,48 @@ describe("methods", () => {
       expect(iframe).toBeInstanceOf(HTMLIFrameElement);
       expect(iframe.height).toBe("400");
     });
+    test.each([
+      {
+        name: "custom title",
+        iframeTitle: "My Rewards",
+        expected: "My Rewards",
+      },
+      {
+        name: "omitted title",
+        iframeTitle: undefined,
+        expected: "widget-type",
+      },
+      {
+        name: "empty title",
+        iframeTitle: "",
+        expected: "widget-type",
+      },
+      {
+        name: "whitespace-only title",
+        iframeTitle: "   ",
+        expected: "widget-type",
+      },
+    ])("iframe title: $name", async ({ iframeTitle, expected }) => {
+      const div = document.createElement("div");
+      div.id = "test";
+      document.body.appendChild(div);
+
+      const config = widgetConfig();
+      const titledWidget = new EmbedWidget({
+        ...config,
+        iframeTitle,
+      });
+
+      vi.spyOn(titledWidget, "_findElement").mockImplementation(
+        () => document.querySelector("#test") as HTMLElement,
+      );
+
+      await titledWidget.load();
+
+      const iframe = document.querySelector("iframe") as HTMLIFrameElement;
+      expect(iframe).toBeInstanceOf(HTMLIFrameElement);
+      expect(iframe.title).toBe(expected);
+    });
     test("cloudinary preconnect links are always present", async () => {
       const div = document.createElement("div");
       div.id = "test";

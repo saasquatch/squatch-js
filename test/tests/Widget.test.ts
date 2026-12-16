@@ -63,6 +63,72 @@ describe("Widget methods", () => {
     expect(frame["squatchJsApi"]).toBeInstanceOf(TestWidget);
   });
 
+  describe("_createFrame title", () => {
+    const widgetWithTitle = (iframeTitle: unknown) =>
+      new TestWidget({
+        api: new WidgetApi({ tenantAlias: TENANT_ALIAS }),
+        content: "<p>DEFAULT_WIDGET_CONTENT</p>",
+        context: { type: "upsert" },
+        domain: DEFAULT_DOMAIN,
+        npmCdn: DEFAULT_NPM_CDN,
+        type: WIDGET_TYPE,
+        iframeTitle: iframeTitle as string,
+      });
+
+    test("sets the iframe title from iframeTitle", () => {
+      const frame = widgetWithTitle("Referral Program")._createFrame();
+
+      expect(frame.title).toBe("Referral Program");
+      expect(frame.getAttribute("title")).toBe("Referral Program");
+    });
+
+    test.each([
+      { name: "omitted", iframeTitle: undefined },
+      { name: "null", iframeTitle: null },
+      { name: "empty", iframeTitle: "" },
+      { name: "whitespace-only", iframeTitle: "   \n\t" },
+      { name: "a number", iframeTitle: 5 },
+      { name: "an object", iframeTitle: { text: "x" } },
+    ])(
+      "falls back to the widget type when iframeTitle is $name",
+      ({ iframeTitle }) => {
+        const frame = widgetWithTitle(iframeTitle)._createFrame();
+
+        expect(frame.title).toBe("ir-tester");
+      },
+    );
+
+    test("trims surrounding whitespace from iframeTitle", () => {
+      const frame = widgetWithTitle("  Referral Program  ")._createFrame();
+
+      expect(frame.title).toBe("Referral Program");
+    });
+
+    test.each([
+      { type: "w/ir-tester", expected: "ir-tester" },
+      { type: "p/program/w/referrer", expected: "referrer" },
+      { type: "REFERRER_WIDGET", expected: "REFERRER_WIDGET" },
+      { type: "", expected: "" },
+    ])("_fallbackTitle for type '$type'", ({ type, expected }) => {
+      widget.type = type;
+
+      expect(widget._fallbackTitle()).toBe(expected);
+    });
+
+    test("sets title alongside other options", () => {
+      const frame = widgetWithTitle("Referral Program")._createFrame({
+        minWidth: "200px",
+        maxWidth: "500px",
+        initialHeight: 300,
+      });
+
+      expect(frame.title).toBe("Referral Program");
+      expect(frame.style.minWidth).toBe("200px");
+      expect(frame.style.maxWidth).toBe("500px");
+      expect(frame.height).toBe("300");
+    });
+  });
+
   describe("_findElement", () => {
     test("no container, has default element", () => {
       document.body.innerHTML = `<div id="squatchembed"></div>`;

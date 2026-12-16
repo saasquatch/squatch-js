@@ -336,6 +336,21 @@ describe("methods", () => {
         fail();
       }
     });
+    test.each([
+      { engagementMedium: "EMBED" as const },
+      { engagementMedium: "POPUP" as const },
+    ])("passes config.iframeTitle to $engagementMedium widget", (args) => {
+      widgets["_renderWidget"](
+        defaultResponse,
+        { ...defaultConfig, ...args, iframeTitle: "Referral program" },
+        defaultContext
+      );
+
+      const WidgetClass =
+        args.engagementMedium === "EMBED" ? EmbedWidget : PopupWidget;
+      // @ts-ignore
+      expect(WidgetClass.mock.calls[0][0].iframeTitle).toBe("Referral program");
+    });
 
     describe("jsOptions", () => {
       test.each([{ widgetType: undefined }, { widgetType: "w/widget-type" }])(

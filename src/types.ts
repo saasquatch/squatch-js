@@ -37,6 +37,7 @@ export interface WidgetConfig {
   jwt?: JWT;
   locale?: string;
   displayOnLoad?: boolean;
+  iframeTitle?: string;
 }
 
 /**
