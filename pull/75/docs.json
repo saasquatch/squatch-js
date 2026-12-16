@@ -58,7 +58,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidgets.ts",
 							"line": 15,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidgets.ts#L15"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidgets.ts#L15"
 						}
 					],
 					"signatures": [
@@ -73,7 +73,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidgets.ts",
 									"line": 15,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidgets.ts#L15"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidgets.ts#L15"
 								}
 							],
 							"type": {
@@ -763,7 +763,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 66,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L66"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L66"
 						}
 					],
 					"type": {
@@ -2890,7 +2890,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 34,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L34"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L34"
 						}
 					],
 					"type": {
@@ -2944,7 +2944,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 82,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L82"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L82"
 						}
 					],
 					"type": {
@@ -3128,7 +3128,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 83,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L83"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L83"
 						}
 					],
 					"type": {
@@ -3328,7 +3328,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 317,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L317"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L317"
 						}
 					],
 					"type": {
@@ -3344,7 +3344,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 									"line": 310,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L310"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L310"
 								}
 							],
 							"signatures": [
@@ -3390,7 +3390,7 @@
 											"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 											"line": 310,
 											"character": 2,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L310"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L310"
 										}
 									],
 									"type": {
@@ -3823,7 +3823,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 56,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L56"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L56"
 						}
 					],
 					"type": {
@@ -16467,7 +16467,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 315,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L315"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L315"
 						}
 					],
 					"type": {
@@ -16483,7 +16483,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 									"line": 247,
 									"character": 8,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L247"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L247"
 								}
 							],
 							"signatures": [
@@ -16517,7 +16517,7 @@
 											"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 											"line": 247,
 											"character": 2,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L247"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L247"
 										}
 									],
 									"type": {
@@ -16773,7 +16773,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 316,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L316"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L316"
 						}
 					],
 					"type": {
@@ -16789,7 +16789,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 									"line": 301,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L301"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L301"
 								}
 							],
 							"signatures": [
@@ -16835,7 +16835,7 @@
 											"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 											"line": 301,
 											"character": 2,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L301"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L301"
 										}
 									],
 									"type": {
@@ -17055,7 +17055,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 46,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L46"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L46"
 						}
 					],
 					"type": {
@@ -17182,7 +17182,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 40,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L40"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L40"
 						}
 					],
 					"type": {
@@ -17248,7 +17248,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 76,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L76"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L76"
 						}
 					],
 					"type": {
@@ -17296,7 +17296,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 61,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L61"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L61"
 						}
 					],
 					"type": {
@@ -17348,7 +17348,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 71,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L71"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L71"
 						}
 					],
 					"type": {
@@ -17393,7 +17393,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 51,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L51"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L51"
 						}
 					],
 					"type": {
@@ -17428,7 +17428,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 319,
 							"character": 13,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L319"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L319"
 						}
 					],
 					"getSignature": {
@@ -17442,7 +17442,7 @@
 								"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 								"line": 319,
 								"character": 2,
-								"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L319"
+								"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L319"
 							}
 						],
 						"type": {
@@ -18325,7 +18325,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 323,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L323"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L323"
 						}
 					],
 					"signatures": [
@@ -18340,7 +18340,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 									"line": 323,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L323"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L323"
 								}
 							],
 							"parameters": [
@@ -18753,7 +18753,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 310,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L310"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L310"
 						}
 					],
 					"signatures": [
@@ -18799,7 +18799,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 									"line": 310,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L310"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L310"
 								}
 							],
 							"type": {
@@ -19360,7 +19360,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 334,
 							"character": 8,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L334"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L334"
 						}
 					],
 					"signatures": [
@@ -19375,7 +19375,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 									"line": 334,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L334"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L334"
 								}
 							],
 							"type": {
@@ -21275,7 +21275,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 216,
 							"character": 8,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L216"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L216"
 						}
 					],
 					"signatures": [
@@ -21352,7 +21352,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 									"line": 216,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L216"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L216"
 								}
 							],
 							"type": {
@@ -22717,7 +22717,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 301,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L301"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L301"
 						}
 					],
 					"signatures": [
@@ -22763,7 +22763,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 									"line": 301,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L301"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L301"
 								}
 							],
 							"type": {
@@ -24657,7 +24657,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 247,
 							"character": 8,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L247"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L247"
 						}
 					],
 					"signatures": [
@@ -24691,7 +24691,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 									"line": 247,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L247"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L247"
 								}
 							],
 							"type": {
@@ -26029,7 +26029,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 256,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L256"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L256"
 						}
 					],
 					"signatures": [
@@ -26089,7 +26089,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 									"line": 256,
 									"character": 19,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L256"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L256"
 								}
 							],
 							"parameters": [
@@ -26133,7 +26133,7 @@
 																	"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 																	"line": 260,
 																	"character": 10,
-																	"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L260"
+																	"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L260"
 																}
 															],
 															"type": {
@@ -26154,7 +26154,7 @@
 																	"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 																	"line": 263,
 																	"character": 10,
-																	"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L263"
+																	"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L263"
 																}
 															],
 															"type": {
@@ -26175,7 +26175,7 @@
 																	"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 																	"line": 261,
 																	"character": 10,
-																	"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L261"
+																	"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L261"
 																}
 															],
 															"type": {
@@ -26196,7 +26196,7 @@
 																	"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 																	"line": 262,
 																	"character": 10,
-																	"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L262"
+																	"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L262"
 																}
 															],
 															"type": {
@@ -26221,7 +26221,7 @@
 															"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 															"line": 259,
 															"character": 8,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L259"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L259"
 														}
 													]
 												}
@@ -26846,7 +26846,7 @@
 					"fileName": "src/widgets/declarative/DeclarativeWidgets.ts",
 					"line": 14,
 					"character": 13,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidgets.ts#L14"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidgets.ts#L14"
 				}
 			],
 			"extendedTypes": [
@@ -26906,7 +26906,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidgets.ts",
 							"line": 39,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidgets.ts#L39"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidgets.ts#L39"
 						}
 					],
 					"signatures": [
@@ -26921,7 +26921,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidgets.ts",
 									"line": 39,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidgets.ts#L39"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidgets.ts#L39"
 								}
 							],
 							"type": {
@@ -27611,7 +27611,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 66,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L66"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L66"
 						}
 					],
 					"type": {
@@ -29738,7 +29738,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 34,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L34"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L34"
 						}
 					],
 					"type": {
@@ -29792,7 +29792,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 82,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L82"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L82"
 						}
 					],
 					"type": {
@@ -29976,7 +29976,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 83,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L83"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L83"
 						}
 					],
 					"type": {
@@ -30176,7 +30176,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 317,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L317"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L317"
 						}
 					],
 					"type": {
@@ -30192,7 +30192,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 									"line": 310,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L310"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L310"
 								}
 							],
 							"signatures": [
@@ -30238,7 +30238,7 @@
 											"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 											"line": 310,
 											"character": 2,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L310"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L310"
 										}
 									],
 									"type": {
@@ -30671,7 +30671,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 56,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L56"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L56"
 						}
 					],
 					"type": {
@@ -43315,7 +43315,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 315,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L315"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L315"
 						}
 					],
 					"type": {
@@ -43331,7 +43331,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 									"line": 247,
 									"character": 8,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L247"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L247"
 								}
 							],
 							"signatures": [
@@ -43365,7 +43365,7 @@
 											"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 											"line": 247,
 											"character": 2,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L247"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L247"
 										}
 									],
 									"type": {
@@ -43621,7 +43621,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 316,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L316"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L316"
 						}
 					],
 					"type": {
@@ -43637,7 +43637,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 									"line": 301,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L301"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L301"
 								}
 							],
 							"signatures": [
@@ -43683,7 +43683,7 @@
 											"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 											"line": 301,
 											"character": 2,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L301"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L301"
 										}
 									],
 									"type": {
@@ -43903,7 +43903,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 46,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L46"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L46"
 						}
 					],
 					"type": {
@@ -44030,7 +44030,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 40,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L40"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L40"
 						}
 					],
 					"type": {
@@ -44096,7 +44096,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 76,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L76"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L76"
 						}
 					],
 					"type": {
@@ -44144,7 +44144,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 61,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L61"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L61"
 						}
 					],
 					"type": {
@@ -44196,7 +44196,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 71,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L71"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L71"
 						}
 					],
 					"type": {
@@ -44241,7 +44241,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 51,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L51"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L51"
 						}
 					],
 					"type": {
@@ -44276,7 +44276,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 319,
 							"character": 13,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L319"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L319"
 						}
 					],
 					"getSignature": {
@@ -44290,7 +44290,7 @@
 								"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 								"line": 319,
 								"character": 2,
-								"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L319"
+								"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L319"
 							}
 						],
 						"type": {
@@ -45173,7 +45173,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 323,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L323"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L323"
 						}
 					],
 					"signatures": [
@@ -45188,7 +45188,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 									"line": 323,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L323"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L323"
 								}
 							],
 							"parameters": [
@@ -45601,7 +45601,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 310,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L310"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L310"
 						}
 					],
 					"signatures": [
@@ -45647,7 +45647,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 									"line": 310,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L310"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L310"
 								}
 							],
 							"type": {
@@ -46208,7 +46208,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 334,
 							"character": 8,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L334"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L334"
 						}
 					],
 					"signatures": [
@@ -46223,7 +46223,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 									"line": 334,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L334"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L334"
 								}
 							],
 							"type": {
@@ -48123,7 +48123,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 216,
 							"character": 8,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L216"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L216"
 						}
 					],
 					"signatures": [
@@ -48200,7 +48200,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 									"line": 216,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L216"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L216"
 								}
 							],
 							"type": {
@@ -49565,7 +49565,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 301,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L301"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L301"
 						}
 					],
 					"signatures": [
@@ -49611,7 +49611,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 									"line": 301,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L301"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L301"
 								}
 							],
 							"type": {
@@ -51505,7 +51505,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 247,
 							"character": 8,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L247"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L247"
 						}
 					],
 					"signatures": [
@@ -51539,7 +51539,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 									"line": 247,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L247"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L247"
 								}
 							],
 							"type": {
@@ -52877,7 +52877,7 @@
 							"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 							"line": 256,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L256"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L256"
 						}
 					],
 					"signatures": [
@@ -52937,7 +52937,7 @@
 									"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 									"line": 256,
 									"character": 19,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L256"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L256"
 								}
 							],
 							"parameters": [
@@ -52981,7 +52981,7 @@
 																	"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 																	"line": 260,
 																	"character": 10,
-																	"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L260"
+																	"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L260"
 																}
 															],
 															"type": {
@@ -53002,7 +53002,7 @@
 																	"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 																	"line": 263,
 																	"character": 10,
-																	"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L263"
+																	"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L263"
 																}
 															],
 															"type": {
@@ -53023,7 +53023,7 @@
 																	"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 																	"line": 261,
 																	"character": 10,
-																	"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L261"
+																	"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L261"
 																}
 															],
 															"type": {
@@ -53044,7 +53044,7 @@
 																	"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 																	"line": 262,
 																	"character": 10,
-																	"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L262"
+																	"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L262"
 																}
 															],
 															"type": {
@@ -53069,7 +53069,7 @@
 															"fileName": "src/widgets/declarative/DeclarativeWidget.ts",
 															"line": 259,
 															"character": 8,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidget.ts#L259"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidget.ts#L259"
 														}
 													]
 												}
@@ -53694,7 +53694,7 @@
 					"fileName": "src/widgets/declarative/DeclarativeWidgets.ts",
 					"line": 38,
 					"character": 13,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/declarative/DeclarativeWidgets.ts#L38"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/declarative/DeclarativeWidgets.ts#L38"
 				}
 			],
 			"extendedTypes": [
@@ -53752,7 +53752,7 @@
 							"fileName": "src/widgets/EmbedWidget.ts",
 							"line": 23,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/EmbedWidget.ts#L23"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/EmbedWidget.ts#L23"
 						}
 					],
 					"signatures": [
@@ -53767,7 +53767,7 @@
 									"fileName": "src/widgets/EmbedWidget.ts",
 									"line": 23,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/EmbedWidget.ts#L23"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/EmbedWidget.ts#L23"
 								}
 							],
 							"parameters": [
@@ -53845,7 +53845,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 56,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L56"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L56"
 						}
 					],
 					"type": {
@@ -53874,7 +53874,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 60,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L60"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L60"
 						}
 					],
 					"type": {
@@ -53920,7 +53920,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 55,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L55"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L55"
 						}
 					],
 					"type": {
@@ -53944,7 +53944,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 58,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L58"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L58"
 						}
 					],
 					"type": {
@@ -53970,7 +53970,7 @@
 							"fileName": "src/widgets/EmbedWidget.ts",
 							"line": 210,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/EmbedWidget.ts#L210"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/EmbedWidget.ts#L210"
 						}
 					],
 					"type": {
@@ -53986,7 +53986,7 @@
 									"fileName": "src/widgets/EmbedWidget.ts",
 									"line": 178,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/EmbedWidget.ts#L178"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/EmbedWidget.ts#L178"
 								}
 							],
 							"signatures": [
@@ -54001,7 +54001,7 @@
 											"fileName": "src/widgets/EmbedWidget.ts",
 											"line": 178,
 											"character": 2,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/EmbedWidget.ts#L178"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/EmbedWidget.ts#L178"
 										}
 									],
 									"type": {
@@ -54025,7 +54025,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 61,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L61"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L61"
 						}
 					],
 					"type": {
@@ -54064,7 +54064,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 59,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L59"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L59"
 						}
 					],
 					"type": {
@@ -54088,7 +54088,7 @@
 							"fileName": "src/widgets/EmbedWidget.ts",
 							"line": 209,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/EmbedWidget.ts#L209"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/EmbedWidget.ts#L209"
 						}
 					],
 					"type": {
@@ -54104,7 +54104,7 @@
 									"fileName": "src/widgets/EmbedWidget.ts",
 									"line": 155,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/EmbedWidget.ts#L155"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/EmbedWidget.ts#L155"
 								}
 							],
 							"signatures": [
@@ -54127,7 +54127,7 @@
 											"fileName": "src/widgets/EmbedWidget.ts",
 											"line": 155,
 											"character": 2,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/EmbedWidget.ts#L155"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/EmbedWidget.ts#L155"
 										}
 									],
 									"type": {
@@ -54151,7 +54151,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 54,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L54"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L54"
 						}
 					],
 					"type": {
@@ -54175,7 +54175,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 57,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L57"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L57"
 						}
 					],
 					"type": {
@@ -54201,7 +54201,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 160,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L160"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L160"
 						}
 					],
 					"signatures": [
@@ -54216,7 +54216,7 @@
 									"fileName": "src/widgets/Widget.ts",
 									"line": 160,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L160"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L160"
 								}
 							],
 							"parameters": [
@@ -54250,7 +54250,7 @@
 															"fileName": "src/widgets/Widget.ts",
 															"line": 163,
 															"character": 4,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L163"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L163"
 														}
 													],
 													"type": {
@@ -54280,7 +54280,7 @@
 															"fileName": "src/widgets/Widget.ts",
 															"line": 162,
 															"character": 4,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L162"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L162"
 														}
 													],
 													"type": {
@@ -54301,7 +54301,7 @@
 															"fileName": "src/widgets/Widget.ts",
 															"line": 161,
 															"character": 4,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L161"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L161"
 														}
 													],
 													"type": {
@@ -54322,7 +54322,7 @@
 															"fileName": "src/widgets/Widget.ts",
 															"line": 164,
 															"character": 4,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L164"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L164"
 														}
 													],
 													"type": {
@@ -54347,7 +54347,7 @@
 													"fileName": "src/widgets/Widget.ts",
 													"line": 160,
 													"character": 25,
-													"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L160"
+													"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L160"
 												}
 											]
 										}
@@ -54387,7 +54387,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 156,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L156"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L156"
 						}
 					],
 					"signatures": [
@@ -54402,7 +54402,7 @@
 									"fileName": "src/widgets/Widget.ts",
 									"line": 156,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L156"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L156"
 								}
 							],
 							"type": {
@@ -54433,7 +54433,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 119,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L119"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L119"
 						}
 					],
 					"signatures": [
@@ -54448,7 +54448,7 @@
 									"fileName": "src/widgets/Widget.ts",
 									"line": 119,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L119"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L119"
 								}
 							],
 							"type": {
@@ -54484,7 +54484,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 192,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L192"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L192"
 						}
 					],
 					"signatures": [
@@ -54499,7 +54499,7 @@
 									"fileName": "src/widgets/Widget.ts",
 									"line": 192,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L192"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L192"
 								}
 							],
 							"type": {
@@ -54544,7 +54544,7 @@
 							"fileName": "src/widgets/EmbedWidget.ts",
 							"line": 178,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/EmbedWidget.ts#L178"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/EmbedWidget.ts#L178"
 						}
 					],
 					"signatures": [
@@ -54559,7 +54559,7 @@
 									"fileName": "src/widgets/EmbedWidget.ts",
 									"line": 178,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/EmbedWidget.ts#L178"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/EmbedWidget.ts#L178"
 								}
 							],
 							"type": {
@@ -54580,7 +54580,7 @@
 							"fileName": "src/widgets/EmbedWidget.ts",
 							"line": 31,
 							"character": 8,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/EmbedWidget.ts#L31"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/EmbedWidget.ts#L31"
 						}
 					],
 					"signatures": [
@@ -54595,7 +54595,7 @@
 									"fileName": "src/widgets/EmbedWidget.ts",
 									"line": 31,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/EmbedWidget.ts#L31"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/EmbedWidget.ts#L31"
 								}
 							],
 							"type": {
@@ -54637,7 +54637,7 @@
 							"fileName": "src/widgets/EmbedWidget.ts",
 							"line": 155,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/EmbedWidget.ts#L155"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/EmbedWidget.ts#L155"
 						}
 					],
 					"signatures": [
@@ -54660,7 +54660,7 @@
 									"fileName": "src/widgets/EmbedWidget.ts",
 									"line": 155,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/EmbedWidget.ts#L155"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/EmbedWidget.ts#L155"
 								}
 							],
 							"type": {
@@ -54681,7 +54681,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 376,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L376"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L376"
 						}
 					],
 					"signatures": [
@@ -54704,7 +54704,7 @@
 									"fileName": "src/widgets/Widget.ts",
 									"line": 376,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L376"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L376"
 								}
 							],
 							"parameters": [
@@ -54806,7 +54806,7 @@
 					"fileName": "src/widgets/EmbedWidget.ts",
 					"line": 22,
 					"character": 21,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/EmbedWidget.ts#L22"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/EmbedWidget.ts#L22"
 				}
 			],
 			"extendedTypes": [
@@ -54864,7 +54864,7 @@
 							"fileName": "src/widgets/PopupWidget.ts",
 							"line": 28,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/PopupWidget.ts#L28"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/PopupWidget.ts#L28"
 						}
 					],
 					"signatures": [
@@ -54879,7 +54879,7 @@
 									"fileName": "src/widgets/PopupWidget.ts",
 									"line": 28,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/PopupWidget.ts#L28"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/PopupWidget.ts#L28"
 								}
 							],
 							"parameters": [
@@ -54951,7 +54951,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 56,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L56"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L56"
 						}
 					],
 					"type": {
@@ -54980,7 +54980,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 60,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L60"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L60"
 						}
 					],
 					"type": {
@@ -55026,7 +55026,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 55,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L55"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L55"
 						}
 					],
 					"type": {
@@ -55050,7 +55050,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 58,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L58"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L58"
 						}
 					],
 					"type": {
@@ -55076,7 +55076,7 @@
 							"fileName": "src/widgets/PopupWidget.ts",
 							"line": 257,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/PopupWidget.ts#L257"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/PopupWidget.ts#L257"
 						}
 					],
 					"type": {
@@ -55092,7 +55092,7 @@
 									"fileName": "src/widgets/PopupWidget.ts",
 									"line": 237,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/PopupWidget.ts#L237"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/PopupWidget.ts#L237"
 								}
 							],
 							"signatures": [
@@ -55107,7 +55107,7 @@
 											"fileName": "src/widgets/PopupWidget.ts",
 											"line": 237,
 											"character": 2,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/PopupWidget.ts#L237"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/PopupWidget.ts#L237"
 										}
 									],
 									"type": {
@@ -55131,7 +55131,7 @@
 							"fileName": "src/widgets/PopupWidget.ts",
 							"line": 26,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/PopupWidget.ts#L26"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/PopupWidget.ts#L26"
 						}
 					],
 					"type": {
@@ -55150,7 +55150,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 61,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L61"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L61"
 						}
 					],
 					"type": {
@@ -55189,7 +55189,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 59,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L59"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L59"
 						}
 					],
 					"type": {
@@ -55213,7 +55213,7 @@
 							"fileName": "src/widgets/PopupWidget.ts",
 							"line": 256,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/PopupWidget.ts#L256"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/PopupWidget.ts#L256"
 						}
 					],
 					"type": {
@@ -55229,7 +55229,7 @@
 									"fileName": "src/widgets/PopupWidget.ts",
 									"line": 209,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/PopupWidget.ts#L209"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/PopupWidget.ts#L209"
 								}
 							],
 							"signatures": [
@@ -55244,7 +55244,7 @@
 											"fileName": "src/widgets/PopupWidget.ts",
 											"line": 209,
 											"character": 2,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/PopupWidget.ts#L209"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/PopupWidget.ts#L209"
 										}
 									],
 									"type": {
@@ -55268,7 +55268,7 @@
 							"fileName": "src/widgets/PopupWidget.ts",
 							"line": 25,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/PopupWidget.ts#L25"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/PopupWidget.ts#L25"
 						}
 					],
 					"type": {
@@ -55296,7 +55296,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 54,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L54"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L54"
 						}
 					],
 					"type": {
@@ -55320,7 +55320,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 57,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L57"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L57"
 						}
 					],
 					"type": {
@@ -55346,7 +55346,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 160,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L160"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L160"
 						}
 					],
 					"signatures": [
@@ -55361,7 +55361,7 @@
 									"fileName": "src/widgets/Widget.ts",
 									"line": 160,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L160"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L160"
 								}
 							],
 							"parameters": [
@@ -55395,7 +55395,7 @@
 															"fileName": "src/widgets/Widget.ts",
 															"line": 163,
 															"character": 4,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L163"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L163"
 														}
 													],
 													"type": {
@@ -55425,7 +55425,7 @@
 															"fileName": "src/widgets/Widget.ts",
 															"line": 162,
 															"character": 4,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L162"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L162"
 														}
 													],
 													"type": {
@@ -55446,7 +55446,7 @@
 															"fileName": "src/widgets/Widget.ts",
 															"line": 161,
 															"character": 4,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L161"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L161"
 														}
 													],
 													"type": {
@@ -55467,7 +55467,7 @@
 															"fileName": "src/widgets/Widget.ts",
 															"line": 164,
 															"character": 4,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L164"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L164"
 														}
 													],
 													"type": {
@@ -55492,7 +55492,7 @@
 													"fileName": "src/widgets/Widget.ts",
 													"line": 160,
 													"character": 25,
-													"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L160"
+													"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L160"
 												}
 											]
 										}
@@ -55532,7 +55532,7 @@
 							"fileName": "src/widgets/PopupWidget.ts",
 							"line": 69,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/PopupWidget.ts#L69"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/PopupWidget.ts#L69"
 						}
 					],
 					"signatures": [
@@ -55547,7 +55547,7 @@
 									"fileName": "src/widgets/PopupWidget.ts",
 									"line": 69,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/PopupWidget.ts#L69"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/PopupWidget.ts#L69"
 								}
 							],
 							"parameters": [
@@ -55590,7 +55590,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 156,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L156"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L156"
 						}
 					],
 					"signatures": [
@@ -55605,7 +55605,7 @@
 									"fileName": "src/widgets/Widget.ts",
 									"line": 156,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L156"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L156"
 								}
 							],
 							"type": {
@@ -55636,7 +55636,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 119,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L119"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L119"
 						}
 					],
 					"signatures": [
@@ -55651,7 +55651,7 @@
 									"fileName": "src/widgets/Widget.ts",
 									"line": 119,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L119"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L119"
 								}
 							],
 							"type": {
@@ -55687,7 +55687,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 192,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L192"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L192"
 						}
 					],
 					"signatures": [
@@ -55702,7 +55702,7 @@
 									"fileName": "src/widgets/Widget.ts",
 									"line": 192,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L192"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L192"
 								}
 							],
 							"type": {
@@ -55747,7 +55747,7 @@
 							"fileName": "src/widgets/PopupWidget.ts",
 							"line": 46,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/PopupWidget.ts#L46"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/PopupWidget.ts#L46"
 						}
 					],
 					"signatures": [
@@ -55762,7 +55762,7 @@
 									"fileName": "src/widgets/PopupWidget.ts",
 									"line": 46,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/PopupWidget.ts#L46"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/PopupWidget.ts#L46"
 								}
 							],
 							"type": {
@@ -55783,7 +55783,7 @@
 							"fileName": "src/widgets/PopupWidget.ts",
 							"line": 237,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/PopupWidget.ts#L237"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/PopupWidget.ts#L237"
 						}
 					],
 					"signatures": [
@@ -55798,7 +55798,7 @@
 									"fileName": "src/widgets/PopupWidget.ts",
 									"line": 237,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/PopupWidget.ts#L237"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/PopupWidget.ts#L237"
 								}
 							],
 							"type": {
@@ -55819,7 +55819,7 @@
 							"fileName": "src/widgets/PopupWidget.ts",
 							"line": 93,
 							"character": 8,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/PopupWidget.ts#L93"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/PopupWidget.ts#L93"
 						}
 					],
 					"signatures": [
@@ -55834,7 +55834,7 @@
 									"fileName": "src/widgets/PopupWidget.ts",
 									"line": 93,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/PopupWidget.ts#L93"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/PopupWidget.ts#L93"
 								}
 							],
 							"type": {
@@ -55876,7 +55876,7 @@
 							"fileName": "src/widgets/PopupWidget.ts",
 							"line": 209,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/PopupWidget.ts#L209"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/PopupWidget.ts#L209"
 						}
 					],
 					"signatures": [
@@ -55891,7 +55891,7 @@
 									"fileName": "src/widgets/PopupWidget.ts",
 									"line": 209,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/PopupWidget.ts#L209"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/PopupWidget.ts#L209"
 								}
 							],
 							"type": {
@@ -55912,7 +55912,7 @@
 							"fileName": "src/widgets/Widget.ts",
 							"line": 376,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L376"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L376"
 						}
 					],
 					"signatures": [
@@ -55935,7 +55935,7 @@
 									"fileName": "src/widgets/Widget.ts",
 									"line": 376,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widget.ts#L376"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widget.ts#L376"
 								}
 							],
 							"parameters": [
@@ -56041,7 +56041,7 @@
 					"fileName": "src/widgets/PopupWidget.ts",
 					"line": 24,
 					"character": 21,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/PopupWidget.ts#L24"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/PopupWidget.ts#L24"
 				}
 			],
 			"extendedTypes": [
@@ -56082,7 +56082,7 @@
 							"fileName": "src/api/WidgetApi.ts",
 							"line": 45,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/api/WidgetApi.ts#L45"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/api/WidgetApi.ts#L45"
 						}
 					],
 					"signatures": [
@@ -56157,7 +56157,7 @@
 									"fileName": "src/api/WidgetApi.ts",
 									"line": 45,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/api/WidgetApi.ts#L45"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/api/WidgetApi.ts#L45"
 								}
 							],
 							"parameters": [
@@ -56205,7 +56205,7 @@
 							"fileName": "src/api/WidgetApi.ts",
 							"line": 26,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/api/WidgetApi.ts#L26"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/api/WidgetApi.ts#L26"
 						}
 					],
 					"type": {
@@ -56224,7 +56224,7 @@
 							"fileName": "src/api/WidgetApi.ts",
 							"line": 27,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/api/WidgetApi.ts#L27"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/api/WidgetApi.ts#L27"
 						}
 					],
 					"type": {
@@ -56243,7 +56243,7 @@
 							"fileName": "src/api/WidgetApi.ts",
 							"line": 170,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/api/WidgetApi.ts#L170"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/api/WidgetApi.ts#L170"
 						}
 					],
 					"type": {
@@ -56259,7 +56259,7 @@
 									"fileName": "src/api/WidgetApi.ts",
 									"line": 152,
 									"character": 8,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/api/WidgetApi.ts#L152"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/api/WidgetApi.ts#L152"
 								}
 							],
 							"signatures": [
@@ -56293,7 +56293,7 @@
 											"fileName": "src/api/WidgetApi.ts",
 											"line": 152,
 											"character": 2,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/api/WidgetApi.ts#L152"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/api/WidgetApi.ts#L152"
 										}
 									],
 									"type": {
@@ -56330,7 +56330,7 @@
 							"fileName": "src/api/WidgetApi.ts",
 							"line": 25,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/api/WidgetApi.ts#L25"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/api/WidgetApi.ts#L25"
 						}
 					],
 					"type": {
@@ -56349,7 +56349,7 @@
 							"fileName": "src/api/WidgetApi.ts",
 							"line": 111,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/api/WidgetApi.ts#L111"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/api/WidgetApi.ts#L111"
 						}
 					],
 					"signatures": [
@@ -56383,7 +56383,7 @@
 									"fileName": "src/api/WidgetApi.ts",
 									"line": 111,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/api/WidgetApi.ts#L111"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/api/WidgetApi.ts#L111"
 								}
 							],
 							"parameters": [
@@ -56438,7 +56438,7 @@
 							"fileName": "src/api/WidgetApi.ts",
 							"line": 152,
 							"character": 8,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/api/WidgetApi.ts#L152"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/api/WidgetApi.ts#L152"
 						}
 					],
 					"signatures": [
@@ -56472,7 +56472,7 @@
 									"fileName": "src/api/WidgetApi.ts",
 									"line": 152,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/api/WidgetApi.ts#L152"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/api/WidgetApi.ts#L152"
 								}
 							],
 							"type": {
@@ -56506,7 +56506,7 @@
 							"fileName": "src/api/WidgetApi.ts",
 							"line": 68,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/api/WidgetApi.ts#L68"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/api/WidgetApi.ts#L68"
 						}
 					],
 					"signatures": [
@@ -56540,7 +56540,7 @@
 									"fileName": "src/api/WidgetApi.ts",
 									"line": 68,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/api/WidgetApi.ts#L68"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/api/WidgetApi.ts#L68"
 								}
 							],
 							"parameters": [
@@ -56627,7 +56627,7 @@
 					"fileName": "src/api/WidgetApi.ts",
 					"line": 24,
 					"character": 21,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/api/WidgetApi.ts#L24"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/api/WidgetApi.ts#L24"
 				}
 			]
 		},
@@ -56672,7 +56672,7 @@
 							"fileName": "src/widgets/Widgets.ts",
 							"line": 66,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widgets.ts#L66"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widgets.ts#L66"
 						}
 					],
 					"signatures": [
@@ -56747,7 +56747,7 @@
 									"fileName": "src/widgets/Widgets.ts",
 									"line": 66,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widgets.ts#L66"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widgets.ts#L66"
 								}
 							],
 							"parameters": [
@@ -56800,7 +56800,7 @@
 							"fileName": "src/widgets/Widgets.ts",
 							"line": 31,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widgets.ts#L31"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widgets.ts#L31"
 						}
 					],
 					"type": {
@@ -56840,7 +56840,7 @@
 							"fileName": "src/widgets/Widgets.ts",
 							"line": 42,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widgets.ts#L42"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widgets.ts#L42"
 						}
 					],
 					"type": {
@@ -56878,7 +56878,7 @@
 							"fileName": "src/widgets/Widgets.ts",
 							"line": 48,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widgets.ts#L48"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widgets.ts#L48"
 						}
 					],
 					"type": {
@@ -56905,7 +56905,7 @@
 							"fileName": "src/widgets/Widgets.ts",
 							"line": 36,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widgets.ts#L36"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widgets.ts#L36"
 						}
 					],
 					"type": {
@@ -56924,7 +56924,7 @@
 							"fileName": "src/widgets/Widgets.ts",
 							"line": 169,
 							"character": 8,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widgets.ts#L169"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widgets.ts#L169"
 						}
 					],
 					"signatures": [
@@ -56964,7 +56964,7 @@
 									"fileName": "src/widgets/Widgets.ts",
 									"line": 169,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widgets.ts#L169"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widgets.ts#L169"
 								}
 							],
 							"parameters": [
@@ -57031,7 +57031,7 @@
 							"fileName": "src/widgets/Widgets.ts",
 							"line": 137,
 							"character": 8,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widgets.ts#L137"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widgets.ts#L137"
 						}
 					],
 					"signatures": [
@@ -57076,7 +57076,7 @@
 									"fileName": "src/widgets/Widgets.ts",
 									"line": 137,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widgets.ts#L137"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widgets.ts#L137"
 								}
 							],
 							"parameters": [
@@ -57142,7 +57142,7 @@
 							"fileName": "src/widgets/Widgets.ts",
 							"line": 90,
 							"character": 8,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widgets.ts#L90"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widgets.ts#L90"
 						}
 					],
 					"signatures": [
@@ -57187,7 +57187,7 @@
 									"fileName": "src/widgets/Widgets.ts",
 									"line": 90,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widgets.ts#L90"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widgets.ts#L90"
 								}
 							],
 							"parameters": [
@@ -57252,7 +57252,7 @@
 															"fileName": "src/widgets/Widgets.ts",
 															"line": 111,
 															"character": 8,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widgets.ts#L111"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widgets.ts#L111"
 														}
 													],
 													"type": {
@@ -57272,7 +57272,7 @@
 															"fileName": "src/widgets/Widgets.ts",
 															"line": 99,
 															"character": 8,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widgets.ts#L99"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widgets.ts#L99"
 														}
 													],
 													"type": {
@@ -57296,7 +57296,7 @@
 													"fileName": "src/widgets/Widgets.ts",
 													"line": 98,
 													"character": 13,
-													"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widgets.ts#L98"
+													"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widgets.ts#L98"
 												}
 											]
 										}
@@ -57339,7 +57339,7 @@
 					"fileName": "src/widgets/Widgets.ts",
 					"line": 27,
 					"character": 21,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/widgets/Widgets.ts#L27"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/widgets/Widgets.ts#L27"
 				}
 			]
 		},
@@ -57371,7 +57371,7 @@
 							"fileName": "src/types.ts",
 							"line": 237,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L237"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L237"
 						}
 					],
 					"type": {
@@ -57396,7 +57396,7 @@
 											"fileName": "src/types.ts",
 											"line": 240,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L240"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L240"
 										}
 									],
 									"type": {
@@ -57417,7 +57417,7 @@
 											"fileName": "src/types.ts",
 											"line": 238,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L238"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L238"
 										}
 									],
 									"type": {
@@ -57438,7 +57438,7 @@
 											"fileName": "src/types.ts",
 											"line": 239,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L239"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L239"
 										}
 									],
 									"type": {
@@ -57462,7 +57462,7 @@
 									"fileName": "src/types.ts",
 									"line": 237,
 									"character": 11,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L237"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L237"
 								}
 							]
 						}
@@ -57481,7 +57481,7 @@
 							"fileName": "src/types.ts",
 							"line": 150,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L150"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L150"
 						}
 					],
 					"type": {
@@ -57506,7 +57506,7 @@
 											"fileName": "src/types.ts",
 											"line": 156,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L156"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L156"
 										}
 									],
 									"type": {
@@ -57531,7 +57531,7 @@
 															"fileName": "src/types.ts",
 															"line": 160,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L160"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L160"
 														}
 													],
 													"type": {
@@ -57552,7 +57552,7 @@
 															"fileName": "src/types.ts",
 															"line": 159,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L159"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L159"
 														}
 													],
 													"type": {
@@ -57573,7 +57573,7 @@
 															"fileName": "src/types.ts",
 															"line": 157,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L157"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L157"
 														}
 													],
 													"type": {
@@ -57594,7 +57594,7 @@
 															"fileName": "src/types.ts",
 															"line": 158,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L158"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L158"
 														}
 													],
 													"type": {
@@ -57619,7 +57619,7 @@
 													"fileName": "src/types.ts",
 													"line": 156,
 													"character": 24,
-													"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L156"
+													"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L156"
 												}
 											]
 										}
@@ -57638,7 +57638,7 @@
 											"fileName": "src/types.ts",
 											"line": 151,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L151"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L151"
 										}
 									],
 									"type": {
@@ -57659,7 +57659,7 @@
 											"fileName": "src/types.ts",
 											"line": 174,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L174"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L174"
 										}
 									],
 									"type": {
@@ -57684,7 +57684,7 @@
 															"fileName": "src/types.ts",
 															"line": 178,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L178"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L178"
 														}
 													],
 													"type": {
@@ -57705,7 +57705,7 @@
 															"fileName": "src/types.ts",
 															"line": 177,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L177"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L177"
 														}
 													],
 													"type": {
@@ -57726,7 +57726,7 @@
 															"fileName": "src/types.ts",
 															"line": 176,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L176"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L176"
 														}
 													],
 													"type": {
@@ -57747,7 +57747,7 @@
 															"fileName": "src/types.ts",
 															"line": 175,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L175"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L175"
 														}
 													],
 													"type": {
@@ -57772,7 +57772,7 @@
 													"fileName": "src/types.ts",
 													"line": 174,
 													"character": 15,
-													"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L174"
+													"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L174"
 												}
 											]
 										}
@@ -57791,7 +57791,7 @@
 											"fileName": "src/types.ts",
 											"line": 180,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L180"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L180"
 										}
 									],
 									"type": {
@@ -57816,7 +57816,7 @@
 															"fileName": "src/types.ts",
 															"line": 184,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L184"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L184"
 														}
 													],
 													"type": {
@@ -57837,7 +57837,7 @@
 															"fileName": "src/types.ts",
 															"line": 183,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L183"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L183"
 														}
 													],
 													"type": {
@@ -57858,7 +57858,7 @@
 															"fileName": "src/types.ts",
 															"line": 182,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L182"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L182"
 														}
 													],
 													"type": {
@@ -57879,7 +57879,7 @@
 															"fileName": "src/types.ts",
 															"line": 181,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L181"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L181"
 														}
 													],
 													"type": {
@@ -57904,7 +57904,7 @@
 													"fileName": "src/types.ts",
 													"line": 180,
 													"character": 18,
-													"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L180"
+													"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L180"
 												}
 											]
 										}
@@ -57923,7 +57923,7 @@
 											"fileName": "src/types.ts",
 											"line": 186,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L186"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L186"
 										}
 									],
 									"type": {
@@ -57948,7 +57948,7 @@
 															"fileName": "src/types.ts",
 															"line": 190,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L190"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L190"
 														}
 													],
 													"type": {
@@ -57969,7 +57969,7 @@
 															"fileName": "src/types.ts",
 															"line": 189,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L189"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L189"
 														}
 													],
 													"type": {
@@ -57990,7 +57990,7 @@
 															"fileName": "src/types.ts",
 															"line": 188,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L188"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L188"
 														}
 													],
 													"type": {
@@ -58011,7 +58011,7 @@
 															"fileName": "src/types.ts",
 															"line": 187,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L187"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L187"
 														}
 													],
 													"type": {
@@ -58036,7 +58036,7 @@
 													"fileName": "src/types.ts",
 													"line": 186,
 													"character": 14,
-													"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L186"
+													"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L186"
 												}
 											],
 											"indexSignature": {
@@ -58050,7 +58050,7 @@
 														"fileName": "src/types.ts",
 														"line": 191,
 														"character": 6,
-														"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L191"
+														"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L191"
 													}
 												],
 												"parameters": [
@@ -58087,7 +58087,7 @@
 											"fileName": "src/types.ts",
 											"line": 162,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L162"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L162"
 										}
 									],
 									"type": {
@@ -58112,7 +58112,7 @@
 															"fileName": "src/types.ts",
 															"line": 166,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L166"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L166"
 														}
 													],
 													"type": {
@@ -58133,7 +58133,7 @@
 															"fileName": "src/types.ts",
 															"line": 165,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L165"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L165"
 														}
 													],
 													"type": {
@@ -58154,7 +58154,7 @@
 															"fileName": "src/types.ts",
 															"line": 164,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L164"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L164"
 														}
 													],
 													"type": {
@@ -58175,7 +58175,7 @@
 															"fileName": "src/types.ts",
 															"line": 163,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L163"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L163"
 														}
 													],
 													"type": {
@@ -58200,7 +58200,7 @@
 													"fileName": "src/types.ts",
 													"line": 162,
 													"character": 14,
-													"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L162"
+													"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L162"
 												}
 											]
 										}
@@ -58219,7 +58219,7 @@
 											"fileName": "src/types.ts",
 											"line": 152,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L152"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L152"
 										}
 									],
 									"type": {
@@ -58242,7 +58242,7 @@
 															"fileName": "src/types.ts",
 															"line": 153,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L153"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L153"
 														}
 													],
 													"type": {
@@ -58261,7 +58261,7 @@
 															"fileName": "src/types.ts",
 															"line": 154,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L154"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L154"
 														}
 													],
 													"type": {
@@ -58284,7 +58284,7 @@
 													"fileName": "src/types.ts",
 													"line": 152,
 													"character": 22,
-													"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L152"
+													"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L152"
 												}
 											]
 										}
@@ -58303,7 +58303,7 @@
 											"fileName": "src/types.ts",
 											"line": 168,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L168"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L168"
 										}
 									],
 									"type": {
@@ -58328,7 +58328,7 @@
 															"fileName": "src/types.ts",
 															"line": 172,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L172"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L172"
 														}
 													],
 													"type": {
@@ -58349,7 +58349,7 @@
 															"fileName": "src/types.ts",
 															"line": 171,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L171"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L171"
 														}
 													],
 													"type": {
@@ -58370,7 +58370,7 @@
 															"fileName": "src/types.ts",
 															"line": 170,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L170"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L170"
 														}
 													],
 													"type": {
@@ -58391,7 +58391,7 @@
 															"fileName": "src/types.ts",
 															"line": 169,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L169"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L169"
 														}
 													],
 													"type": {
@@ -58416,7 +58416,7 @@
 													"fileName": "src/types.ts",
 													"line": 168,
 													"character": 14,
-													"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L168"
+													"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L168"
 												}
 											]
 										}
@@ -58443,7 +58443,7 @@
 									"fileName": "src/types.ts",
 									"line": 150,
 									"character": 10,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L150"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L150"
 								}
 							]
 						}
@@ -58470,7 +58470,7 @@
 							"fileName": "src/types.ts",
 							"line": 223,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L223"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L223"
 						}
 					],
 					"type": {
@@ -58495,7 +58495,7 @@
 											"fileName": "src/types.ts",
 											"line": 229,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L229"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L229"
 										}
 									],
 									"type": {
@@ -58516,7 +58516,7 @@
 											"fileName": "src/types.ts",
 											"line": 230,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L230"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L230"
 										}
 									],
 									"type": {
@@ -58537,7 +58537,7 @@
 											"fileName": "src/types.ts",
 											"line": 224,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L224"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L224"
 										}
 									],
 									"type": {
@@ -58562,7 +58562,7 @@
 															"fileName": "src/types.ts",
 															"line": 225,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L225"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L225"
 														}
 													],
 													"type": {
@@ -58583,7 +58583,7 @@
 															"fileName": "src/types.ts",
 															"line": 227,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L227"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L227"
 														}
 													],
 													"type": {
@@ -58604,7 +58604,7 @@
 															"fileName": "src/types.ts",
 															"line": 226,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L226"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L226"
 														}
 													],
 													"type": {
@@ -58628,7 +58628,7 @@
 													"fileName": "src/types.ts",
 													"line": 224,
 													"character": 21,
-													"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L224"
+													"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L224"
 												}
 											]
 										}
@@ -58647,7 +58647,7 @@
 											"fileName": "src/types.ts",
 											"line": 232,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L232"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L232"
 										}
 									],
 									"type": {
@@ -58668,7 +58668,7 @@
 											"fileName": "src/types.ts",
 											"line": 231,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L231"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L231"
 										}
 									],
 									"type": {
@@ -58694,7 +58694,7 @@
 									"fileName": "src/types.ts",
 									"line": 223,
 									"character": 15,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L223"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L223"
 								}
 							]
 						}
@@ -58713,7 +58713,7 @@
 							"fileName": "src/types.ts",
 							"line": 149,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L149"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L149"
 						}
 					],
 					"type": {
@@ -58742,7 +58742,7 @@
 							"fileName": "src/types.ts",
 							"line": 145,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L145"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L145"
 						}
 					],
 					"type": {
@@ -58767,7 +58767,7 @@
 											"fileName": "src/types.ts",
 											"line": 146,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L146"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L146"
 										}
 									],
 									"type": {
@@ -58788,7 +58788,7 @@
 											"fileName": "src/types.ts",
 											"line": 147,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L147"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L147"
 										}
 									],
 									"type": {
@@ -58811,7 +58811,7 @@
 									"fileName": "src/types.ts",
 									"line": 145,
 									"character": 9,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L145"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L145"
 								}
 							]
 						}
@@ -58830,7 +58830,7 @@
 							"fileName": "src/types.ts",
 							"line": 194,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L194"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L194"
 						}
 					],
 					"type": {
@@ -58855,7 +58855,7 @@
 											"fileName": "src/types.ts",
 											"line": 205,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L205"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L205"
 										}
 									],
 									"type": {
@@ -58876,7 +58876,7 @@
 											"fileName": "src/types.ts",
 											"line": 195,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L195"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L195"
 										}
 									],
 									"type": {
@@ -58901,7 +58901,7 @@
 															"fileName": "src/types.ts",
 															"line": 196,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L196"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L196"
 														}
 													],
 													"type": {
@@ -58922,7 +58922,7 @@
 															"fileName": "src/types.ts",
 															"line": 198,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L198"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L198"
 														}
 													],
 													"type": {
@@ -58943,7 +58943,7 @@
 															"fileName": "src/types.ts",
 															"line": 197,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L197"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L197"
 														}
 													],
 													"type": {
@@ -58967,7 +58967,7 @@
 													"fileName": "src/types.ts",
 													"line": 195,
 													"character": 18,
-													"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L195"
+													"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L195"
 												}
 											]
 										}
@@ -58986,7 +58986,7 @@
 											"fileName": "src/types.ts",
 											"line": 200,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L200"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L200"
 										}
 									],
 									"type": {
@@ -59011,7 +59011,7 @@
 															"fileName": "src/types.ts",
 															"line": 201,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L201"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L201"
 														}
 													],
 													"type": {
@@ -59032,7 +59032,7 @@
 															"fileName": "src/types.ts",
 															"line": 203,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L203"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L203"
 														}
 													],
 													"type": {
@@ -59053,7 +59053,7 @@
 															"fileName": "src/types.ts",
 															"line": 202,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L202"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L202"
 														}
 													],
 													"type": {
@@ -59077,7 +59077,7 @@
 													"fileName": "src/types.ts",
 													"line": 200,
 													"character": 23,
-													"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L200"
+													"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L200"
 												}
 											]
 										}
@@ -59099,7 +59099,7 @@
 									"fileName": "src/types.ts",
 									"line": 194,
 									"character": 18,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L194"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L194"
 								}
 							]
 						}
@@ -59118,7 +59118,7 @@
 							"fileName": "src/types.ts",
 							"line": 207,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L207"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L207"
 						}
 					],
 					"type": {
@@ -59143,7 +59143,7 @@
 											"fileName": "src/types.ts",
 											"line": 218,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L218"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L218"
 										}
 									],
 									"type": {
@@ -59164,7 +59164,7 @@
 											"fileName": "src/types.ts",
 											"line": 208,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L208"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L208"
 										}
 									],
 									"type": {
@@ -59189,7 +59189,7 @@
 															"fileName": "src/types.ts",
 															"line": 209,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L209"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L209"
 														}
 													],
 													"type": {
@@ -59210,7 +59210,7 @@
 															"fileName": "src/types.ts",
 															"line": 211,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L211"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L211"
 														}
 													],
 													"type": {
@@ -59231,7 +59231,7 @@
 															"fileName": "src/types.ts",
 															"line": 210,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L210"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L210"
 														}
 													],
 													"type": {
@@ -59255,7 +59255,7 @@
 													"fileName": "src/types.ts",
 													"line": 208,
 													"character": 18,
-													"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L208"
+													"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L208"
 												}
 											]
 										}
@@ -59274,7 +59274,7 @@
 											"fileName": "src/types.ts",
 											"line": 213,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L213"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L213"
 										}
 									],
 									"type": {
@@ -59299,7 +59299,7 @@
 															"fileName": "src/types.ts",
 															"line": 214,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L214"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L214"
 														}
 													],
 													"type": {
@@ -59320,7 +59320,7 @@
 															"fileName": "src/types.ts",
 															"line": 216,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L216"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L216"
 														}
 													],
 													"type": {
@@ -59341,7 +59341,7 @@
 															"fileName": "src/types.ts",
 															"line": 215,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L215"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L215"
 														}
 													],
 													"type": {
@@ -59365,7 +59365,7 @@
 													"fileName": "src/types.ts",
 													"line": 213,
 													"character": 23,
-													"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L213"
+													"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L213"
 												}
 											]
 										}
@@ -59387,7 +59387,7 @@
 									"fileName": "src/types.ts",
 									"line": 207,
 									"character": 20,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L207"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L207"
 								}
 							]
 						}
@@ -59414,7 +59414,7 @@
 							"fileName": "src/types.ts",
 							"line": 245,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L245"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L245"
 						}
 					],
 					"type": {
@@ -59439,7 +59439,7 @@
 											"fileName": "src/types.ts",
 											"line": 246,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L246"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L246"
 										}
 									],
 									"type": {
@@ -59464,7 +59464,7 @@
 															"fileName": "src/types.ts",
 															"line": 251,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L251"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L251"
 														}
 													],
 													"type": {
@@ -59487,7 +59487,7 @@
 																			"fileName": "src/types.ts",
 																			"line": 253,
 																			"character": 8,
-																			"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L253"
+																			"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L253"
 																		}
 																	],
 																	"type": {
@@ -59515,7 +59515,7 @@
 																			"fileName": "src/types.ts",
 																			"line": 252,
 																			"character": 8,
-																			"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L252"
+																			"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L252"
 																		}
 																	],
 																	"type": {
@@ -59538,7 +59538,7 @@
 																	"fileName": "src/types.ts",
 																	"line": 251,
 																	"character": 17,
-																	"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L251"
+																	"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L251"
 																}
 															]
 														}
@@ -59557,7 +59557,7 @@
 															"fileName": "src/types.ts",
 															"line": 247,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L247"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L247"
 														}
 													],
 													"type": {
@@ -59580,7 +59580,7 @@
 																			"fileName": "src/types.ts",
 																			"line": 249,
 																			"character": 8,
-																			"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L249"
+																			"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L249"
 																		}
 																	],
 																	"type": {
@@ -59608,7 +59608,7 @@
 																			"fileName": "src/types.ts",
 																			"line": 248,
 																			"character": 8,
-																			"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L248"
+																			"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L248"
 																		}
 																	],
 																	"type": {
@@ -59631,7 +59631,7 @@
 																	"fileName": "src/types.ts",
 																	"line": 247,
 																	"character": 17,
-																	"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L247"
+																	"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L247"
 																}
 															]
 														}
@@ -59652,7 +59652,7 @@
 													"fileName": "src/types.ts",
 													"line": 246,
 													"character": 22,
-													"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L246"
+													"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L246"
 												}
 											]
 										}
@@ -59671,7 +59671,7 @@
 											"fileName": "src/types.ts",
 											"line": 256,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L256"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L256"
 										}
 									],
 									"type": {
@@ -59696,7 +59696,7 @@
 															"fileName": "src/types.ts",
 															"line": 261,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L261"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L261"
 														}
 													],
 													"type": {
@@ -59719,7 +59719,7 @@
 																			"fileName": "src/types.ts",
 																			"line": 263,
 																			"character": 8,
-																			"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L263"
+																			"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L263"
 																		}
 																	],
 																	"type": {
@@ -59747,7 +59747,7 @@
 																			"fileName": "src/types.ts",
 																			"line": 262,
 																			"character": 8,
-																			"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L262"
+																			"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L262"
 																		}
 																	],
 																	"type": {
@@ -59770,7 +59770,7 @@
 																	"fileName": "src/types.ts",
 																	"line": 261,
 																	"character": 17,
-																	"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L261"
+																	"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L261"
 																}
 															]
 														}
@@ -59789,7 +59789,7 @@
 															"fileName": "src/types.ts",
 															"line": 257,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L257"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L257"
 														}
 													],
 													"type": {
@@ -59812,7 +59812,7 @@
 																			"fileName": "src/types.ts",
 																			"line": 259,
 																			"character": 8,
-																			"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L259"
+																			"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L259"
 																		}
 																	],
 																	"type": {
@@ -59840,7 +59840,7 @@
 																			"fileName": "src/types.ts",
 																			"line": 258,
 																			"character": 8,
-																			"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L258"
+																			"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L258"
 																		}
 																	],
 																	"type": {
@@ -59863,7 +59863,7 @@
 																	"fileName": "src/types.ts",
 																	"line": 257,
 																	"character": 17,
-																	"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L257"
+																	"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L257"
 																}
 															]
 														}
@@ -59884,7 +59884,7 @@
 													"fileName": "src/types.ts",
 													"line": 256,
 													"character": 19,
-													"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L256"
+													"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L256"
 												}
 											]
 										}
@@ -59905,7 +59905,7 @@
 									"fileName": "src/types.ts",
 									"line": 245,
 									"character": 15,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L245"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L245"
 								}
 							]
 						}
@@ -59932,7 +59932,7 @@
 					"fileName": "src/types.ts",
 					"line": 141,
 					"character": 17,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L141"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L141"
 				}
 			]
 		},
@@ -60008,7 +60008,7 @@
 							"fileName": "src/types.ts",
 							"line": 16,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L16"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L16"
 						}
 					],
 					"type": {
@@ -60029,7 +60029,7 @@
 							"fileName": "src/types.ts",
 							"line": 14,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L14"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L14"
 						}
 					],
 					"type": {
@@ -60050,7 +60050,7 @@
 							"fileName": "src/types.ts",
 							"line": 15,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L15"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L15"
 						}
 					],
 					"type": {
@@ -60069,7 +60069,7 @@
 							"fileName": "src/types.ts",
 							"line": 13,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L13"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L13"
 						}
 					],
 					"type": {
@@ -60094,7 +60094,7 @@
 					"fileName": "src/types.ts",
 					"line": 12,
 					"character": 17,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L12"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L12"
 				}
 			]
 		},
@@ -60163,7 +60163,7 @@
 							"fileName": "src/types.ts",
 							"line": 65,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L65"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L65"
 						}
 					],
 					"type": {
@@ -60186,7 +60186,7 @@
 							"fileName": "src/types.ts",
 							"line": 66,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L66"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L66"
 						}
 					],
 					"type": {
@@ -60207,7 +60207,7 @@
 							"fileName": "src/types.ts",
 							"line": 63,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L63"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L63"
 						}
 					],
 					"type": {
@@ -60230,7 +60230,7 @@
 							"fileName": "src/types.ts",
 							"line": 64,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L64"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L64"
 						}
 					],
 					"type": {
@@ -60255,7 +60255,7 @@
 					"fileName": "src/types.ts",
 					"line": 62,
 					"character": 17,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L62"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L62"
 				}
 			]
 		},
@@ -60349,7 +60349,7 @@
 							"fileName": "src/types.ts",
 							"line": 35,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L35"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L35"
 						}
 					],
 					"type": {
@@ -60384,7 +60384,7 @@
 							"fileName": "src/types.ts",
 							"line": 39,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L39"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L39"
 						}
 					],
 					"type": {
@@ -60405,7 +60405,7 @@
 							"fileName": "src/types.ts",
 							"line": 34,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L34"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L34"
 						}
 					],
 					"type": {
@@ -60428,7 +60428,7 @@
 							"fileName": "src/types.ts",
 							"line": 37,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L37"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L37"
 						}
 					],
 					"type": {
@@ -60449,7 +60449,7 @@
 							"fileName": "src/types.ts",
 							"line": 38,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L38"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L38"
 						}
 					],
 					"type": {
@@ -60470,7 +60470,7 @@
 							"fileName": "src/types.ts",
 							"line": 36,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L36"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L36"
 						}
 					],
 					"type": {
@@ -60491,7 +60491,7 @@
 							"fileName": "src/types.ts",
 							"line": 32,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L32"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L32"
 						}
 					],
 					"type": {
@@ -60514,7 +60514,7 @@
 							"fileName": "src/types.ts",
 							"line": 33,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L33"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L33"
 						}
 					],
 					"type": {
@@ -60543,7 +60543,7 @@
 					"fileName": "src/types.ts",
 					"line": 31,
 					"character": 17,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L31"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L31"
 				}
 			]
 		},
@@ -60621,7 +60621,7 @@
 							"fileName": "src/types.ts",
 							"line": 78,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L78"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L78"
 						}
 					],
 					"type": {
@@ -60642,7 +60642,7 @@
 							"fileName": "src/types.ts",
 							"line": 77,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L77"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L77"
 						}
 					],
 					"type": {
@@ -60670,7 +60670,7 @@
 					"fileName": "src/types.ts",
 					"line": 76,
 					"character": 17,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L76"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L76"
 				}
 			]
 		},
@@ -60700,7 +60700,7 @@
 							"fileName": "src/types.ts",
 							"line": 47,
 							"character": 2,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L47"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L47"
 						}
 					],
 					"type": {
@@ -60725,7 +60725,7 @@
 											"fileName": "src/types.ts",
 											"line": 48,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L48"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L48"
 										}
 									],
 									"type": {
@@ -60748,7 +60748,7 @@
 											"fileName": "src/types.ts",
 											"line": 50,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L50"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L50"
 										}
 									],
 									"type": {
@@ -60773,7 +60773,7 @@
 															"fileName": "src/types.ts",
 															"line": 51,
 															"character": 6,
-															"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L51"
+															"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L51"
 														}
 													],
 													"type": {
@@ -60798,7 +60798,7 @@
 																				"fileName": "src/types.ts",
 																				"line": 51,
 																				"character": 29,
-																				"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L51"
+																				"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L51"
 																			}
 																		],
 																		"type": {
@@ -60817,7 +60817,7 @@
 																				"fileName": "src/types.ts",
 																				"line": 51,
 																				"character": 46,
-																				"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L51"
+																				"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L51"
 																			}
 																		],
 																		"type": {
@@ -60840,7 +60840,7 @@
 																		"fileName": "src/types.ts",
 																		"line": 51,
 																		"character": 27,
-																		"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L51"
+																		"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L51"
 																	}
 																]
 															}
@@ -60861,7 +60861,7 @@
 													"fileName": "src/types.ts",
 													"line": 50,
 													"character": 11,
-													"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L50"
+													"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L50"
 												}
 											]
 										}
@@ -60880,7 +60880,7 @@
 											"fileName": "src/types.ts",
 											"line": 49,
 											"character": 4,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L49"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L49"
 										}
 									],
 									"type": {
@@ -60904,7 +60904,7 @@
 									"fileName": "src/types.ts",
 									"line": 47,
 									"character": 10,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L47"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L47"
 								}
 							]
 						}
@@ -60924,7 +60924,7 @@
 					"fileName": "src/types.ts",
 					"line": 46,
 					"character": 17,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L46"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L46"
 				}
 			]
 		},
@@ -60939,7 +60939,7 @@
 					"fileName": "src/types.ts",
 					"line": 111,
 					"character": 12,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L111"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L111"
 				}
 			],
 			"type": {
@@ -60964,7 +60964,7 @@
 									"fileName": "src/types.ts",
 									"line": 114,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L114"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L114"
 								}
 							],
 							"type": {
@@ -60999,7 +60999,7 @@
 									"fileName": "src/types.ts",
 									"line": 116,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L116"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L116"
 								}
 							],
 							"type": {
@@ -61020,7 +61020,7 @@
 									"fileName": "src/types.ts",
 									"line": 113,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L113"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L113"
 								}
 							],
 							"type": {
@@ -61043,7 +61043,7 @@
 									"fileName": "src/types.ts",
 									"line": 115,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L115"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L115"
 								}
 							],
 							"type": {
@@ -61062,7 +61062,7 @@
 									"fileName": "src/types.ts",
 									"line": 112,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L112"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L112"
 								}
 							],
 							"type": {
@@ -61096,7 +61096,7 @@
 									"fileName": "src/types.ts",
 									"line": 117,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L117"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L117"
 								}
 							],
 							"type": {
@@ -61125,7 +61125,7 @@
 							"fileName": "src/types.ts",
 							"line": 111,
 							"character": 32,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L111"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L111"
 						}
 					]
 				}
@@ -61142,7 +61142,7 @@
 					"fileName": "src/types.ts",
 					"line": 87,
 					"character": 12,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L87"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L87"
 				}
 			],
 			"type": {
@@ -61158,7 +61158,7 @@
 							"fileName": "src/types.ts",
 							"line": 87,
 							"character": 25,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L87"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L87"
 						}
 					],
 					"indexSignature": {
@@ -61172,7 +61172,7 @@
 								"fileName": "src/types.ts",
 								"line": 88,
 								"character": 2,
-								"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L88"
+								"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L88"
 							}
 						],
 						"parameters": [
@@ -61207,7 +61207,7 @@
 					"fileName": "src/types.ts",
 					"line": 19,
 					"character": 12,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L19"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L19"
 				}
 			],
 			"type": {
@@ -61262,7 +61262,7 @@
 					"fileName": "src/types.ts",
 					"line": 96,
 					"character": 12,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L96"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L96"
 				}
 			],
 			"type": {
@@ -61290,7 +61290,7 @@
 					"fileName": "src/types.ts",
 					"line": 134,
 					"character": 12,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L134"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L134"
 				}
 			],
 			"type": {
@@ -61309,7 +61309,7 @@
 					"fileName": "src/types.ts",
 					"line": 136,
 					"character": 12,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L136"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L136"
 				}
 			],
 			"type": {
@@ -61332,7 +61332,7 @@
 									"fileName": "src/types.ts",
 									"line": 137,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L137"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L137"
 								}
 							],
 							"type": {
@@ -61354,7 +61354,7 @@
 									"fileName": "src/types.ts",
 									"line": 138,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L138"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L138"
 								}
 							],
 							"type": {
@@ -61377,7 +61377,7 @@
 							"fileName": "src/types.ts",
 							"line": 136,
 							"character": 29,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L136"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L136"
 						}
 					]
 				}
@@ -61394,7 +61394,7 @@
 					"fileName": "src/types.ts",
 					"line": 133,
 					"character": 12,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L133"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L133"
 				}
 			],
 			"type": {
@@ -61413,7 +61413,7 @@
 					"fileName": "src/types.ts",
 					"line": 102,
 					"character": 12,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L102"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L102"
 				}
 			],
 			"type": {
@@ -61438,7 +61438,7 @@
 									"fileName": "src/types.ts",
 									"line": 106,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L106"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L106"
 								}
 							],
 							"type": {
@@ -61473,7 +61473,7 @@
 									"fileName": "src/types.ts",
 									"line": 105,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L105"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L105"
 								}
 							],
 							"type": {
@@ -61496,7 +61496,7 @@
 									"fileName": "src/types.ts",
 									"line": 107,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L107"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L107"
 								}
 							],
 							"type": {
@@ -61515,7 +61515,7 @@
 									"fileName": "src/types.ts",
 									"line": 103,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L103"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L103"
 								}
 							],
 							"type": {
@@ -61536,7 +61536,7 @@
 									"fileName": "src/types.ts",
 									"line": 104,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L104"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L104"
 								}
 							],
 							"type": {
@@ -61568,7 +61568,7 @@
 									"fileName": "src/types.ts",
 									"line": 108,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L108"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L108"
 								}
 							],
 							"type": {
@@ -61597,7 +61597,7 @@
 							"fileName": "src/types.ts",
 							"line": 102,
 							"character": 34,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L102"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L102"
 						}
 					]
 				}
@@ -61614,7 +61614,7 @@
 					"fileName": "src/types.ts",
 					"line": 81,
 					"character": 12,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L81"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L81"
 				}
 			],
 			"type": {
@@ -61637,7 +61637,7 @@
 									"fileName": "src/types.ts",
 									"line": 83,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L83"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L83"
 								}
 							],
 							"type": {
@@ -61656,7 +61656,7 @@
 									"fileName": "src/types.ts",
 									"line": 82,
 									"character": 2,
-									"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L82"
+									"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L82"
 								}
 							],
 							"type": {
@@ -61679,7 +61679,7 @@
 							"fileName": "src/types.ts",
 							"line": 81,
 							"character": 19,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L81"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L81"
 						}
 					],
 					"indexSignature": {
@@ -61693,7 +61693,7 @@
 								"fileName": "src/types.ts",
 								"line": 84,
 								"character": 2,
-								"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L84"
+								"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L84"
 							}
 						],
 						"parameters": [
@@ -61728,7 +61728,7 @@
 					"fileName": "src/types.ts",
 					"line": 120,
 					"character": 12,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L120"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L120"
 				}
 			],
 			"type": {
@@ -61760,7 +61760,7 @@
 					"fileName": "src/types.ts",
 					"line": 121,
 					"character": 12,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L121"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L121"
 				}
 			],
 			"type": {
@@ -61804,7 +61804,7 @@
 					"fileName": "src/types.ts",
 					"line": 126,
 					"character": 12,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L126"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L126"
 				}
 			],
 			"type": {
@@ -61836,7 +61836,7 @@
 					"fileName": "src/types.ts",
 					"line": 3,
 					"character": 12,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/types.ts#L3"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/types.ts#L3"
 				}
 			],
 			"typeParameters": [
@@ -61914,7 +61914,7 @@
 					"fileName": "src/squatch.ts",
 					"line": 59,
 					"character": 16,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/squatch.ts#L59"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/squatch.ts#L59"
 				}
 			],
 			"signatures": [
@@ -61989,7 +61989,7 @@
 							"fileName": "src/squatch.ts",
 							"line": 59,
 							"character": 0,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/squatch.ts#L59"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/squatch.ts#L59"
 						}
 					],
 					"type": {
@@ -62022,7 +62022,7 @@
 					"fileName": "src/squatch.ts",
 					"line": 187,
 					"character": 16,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/squatch.ts#L187"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/squatch.ts#L187"
 				}
 			],
 			"signatures": [
@@ -62071,7 +62071,7 @@
 							"fileName": "src/squatch.ts",
 							"line": 187,
 							"character": 0,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/squatch.ts#L187"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/squatch.ts#L187"
 						}
 					],
 					"parameters": [
@@ -62113,7 +62113,7 @@
 					"fileName": "src/squatch.ts",
 					"line": 90,
 					"character": 16,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/squatch.ts#L90"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/squatch.ts#L90"
 				}
 			],
 			"signatures": [
@@ -62194,7 +62194,7 @@
 							"fileName": "src/squatch.ts",
 							"line": 90,
 							"character": 0,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/squatch.ts#L90"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/squatch.ts#L90"
 						}
 					],
 					"type": {
@@ -62230,7 +62230,7 @@
 					"fileName": "src/docs.ts",
 					"line": 2,
 					"character": 16,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/docs.ts#L2"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/docs.ts#L2"
 				}
 			],
 			"signatures": [
@@ -62245,7 +62245,7 @@
 							"fileName": "src/docs.ts",
 							"line": 2,
 							"character": 0,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/docs.ts#L2"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/docs.ts#L2"
 						}
 					],
 					"type": {
@@ -62266,7 +62266,7 @@
 					"fileName": "src/squatch.ts",
 					"line": 141,
 					"character": 16,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/squatch.ts#L141"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/squatch.ts#L141"
 				}
 			],
 			"signatures": [
@@ -62364,7 +62364,7 @@
 							"fileName": "src/squatch.ts",
 							"line": 141,
 							"character": 0,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/squatch.ts#L141"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/squatch.ts#L141"
 						}
 					],
 					"parameters": [
@@ -62400,7 +62400,7 @@
 					"fileName": "src/squatch.ts",
 					"line": 205,
 					"character": 16,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/squatch.ts#L205"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/squatch.ts#L205"
 				}
 			],
 			"signatures": [
@@ -62454,7 +62454,7 @@
 							"fileName": "src/squatch.ts",
 							"line": 205,
 							"character": 0,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/squatch.ts#L205"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/squatch.ts#L205"
 						}
 					],
 					"type": {
@@ -62475,7 +62475,7 @@
 					"fileName": "src/squatch.ts",
 					"line": 172,
 					"character": 16,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/squatch.ts#L172"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/squatch.ts#L172"
 				}
 			],
 			"signatures": [
@@ -62509,7 +62509,7 @@
 							"fileName": "src/squatch.ts",
 							"line": 172,
 							"character": 0,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/squatch.ts#L172"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/squatch.ts#L172"
 						}
 					],
 					"parameters": [
@@ -62540,7 +62540,7 @@
 											"fileName": "src/squatch.ts",
 											"line": 172,
 											"character": 26,
-											"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/squatch.ts#L172"
+											"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/squatch.ts#L172"
 										}
 									],
 									"signatures": [
@@ -62555,7 +62555,7 @@
 													"fileName": "src/squatch.ts",
 													"line": 172,
 													"character": 26,
-													"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/squatch.ts#L172"
+													"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/squatch.ts#L172"
 												}
 											],
 											"type": {
@@ -62586,7 +62586,7 @@
 					"fileName": "src/squatch.ts",
 					"line": 105,
 					"character": 16,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/squatch.ts#L105"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/squatch.ts#L105"
 				}
 			],
 			"signatures": [
@@ -62652,7 +62652,7 @@
 							"fileName": "src/squatch.ts",
 							"line": 105,
 							"character": 0,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/squatch.ts#L105"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/squatch.ts#L105"
 						}
 					],
 					"parameters": [
@@ -62719,7 +62719,7 @@
 					"fileName": "src/squatch.ts",
 					"line": 75,
 					"character": 16,
-					"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/squatch.ts#L75"
+					"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/squatch.ts#L75"
 				}
 			],
 			"signatures": [
@@ -62794,7 +62794,7 @@
 							"fileName": "src/squatch.ts",
 							"line": 75,
 							"character": 0,
-							"url": "https://github.com/saasquatch/squatch-js/blob/d1121cd/src/squatch.ts#L75"
+							"url": "https://github.com/saasquatch/squatch-js/blob/681fdd4/src/squatch.ts#L75"
 						}
 					],
 					"type": {
