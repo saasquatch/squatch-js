@@ -64,26 +64,42 @@ describe("Widget methods", () => {
   });
 
   describe("_createFrame title", () => {
-    test("sets the iframe title when provided", () => {
-      const frame = widget._createFrame({ title: "Referral Program" });
+    const widgetWithTitle = (iframeTitle: unknown) =>
+      new TestWidget({
+        api: new WidgetApi({ tenantAlias: TENANT_ALIAS }),
+        content: "<p>DEFAULT_WIDGET_CONTENT</p>",
+        context: { type: "upsert" },
+        domain: DEFAULT_DOMAIN,
+        npmCdn: DEFAULT_NPM_CDN,
+        type: WIDGET_TYPE,
+        iframeTitle: iframeTitle as string,
+      });
+
+    test("sets the iframe title from iframeTitle", () => {
+      const frame = widgetWithTitle("Referral Program")._createFrame();
 
       expect(frame.title).toBe("Referral Program");
       expect(frame.getAttribute("title")).toBe("Referral Program");
     });
 
     test.each([
-      { name: "options omitted", options: undefined },
-      { name: "title omitted", options: {} },
-      { name: "title empty", options: { title: "" } },
-      { name: "title whitespace-only", options: { title: "   \n\t" } },
-    ])("falls back to the widget type when $name", ({ options }) => {
-      const frame = widget._createFrame(options);
+      { name: "omitted", iframeTitle: undefined },
+      { name: "null", iframeTitle: null },
+      { name: "empty", iframeTitle: "" },
+      { name: "whitespace-only", iframeTitle: "   \n\t" },
+      { name: "a number", iframeTitle: 5 },
+      { name: "an object", iframeTitle: { text: "x" } },
+    ])(
+      "falls back to the widget type when iframeTitle is $name",
+      ({ iframeTitle }) => {
+        const frame = widgetWithTitle(iframeTitle)._createFrame();
 
-      expect(frame.title).toBe("ir-tester");
-    });
+        expect(frame.title).toBe("ir-tester");
+      },
+    );
 
-    test("trims surrounding whitespace from a provided title", () => {
-      const frame = widget._createFrame({ title: "  Referral Program  " });
+    test("trims surrounding whitespace from iframeTitle", () => {
+      const frame = widgetWithTitle("  Referral Program  ")._createFrame();
 
       expect(frame.title).toBe("Referral Program");
     });
@@ -100,8 +116,7 @@ describe("Widget methods", () => {
     });
 
     test("sets title alongside other options", () => {
-      const frame = widget._createFrame({
-        title: "Referral Program",
+      const frame = widgetWithTitle("Referral Program")._createFrame({
         minWidth: "200px",
         maxWidth: "500px",
         initialHeight: 300,

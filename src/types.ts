@@ -37,6 +37,7 @@ export interface WidgetConfig {
   jwt?: JWT;
   locale?: string;
   displayOnLoad?: boolean;
+  iframeTitle?: string;
 }
 
 /**
@@ -46,7 +47,6 @@ export interface WidgetConfig {
 export interface WidgetValueConfig {
   values: {
     brandingConfig?: BrandingConfiguration;
-    title?: string;
     meta?: {
       dependencies?: Array<{ package: string; version: string }>;
     };

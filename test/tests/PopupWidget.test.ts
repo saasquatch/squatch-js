@@ -348,34 +348,29 @@ describe("methods", () => {
     test.each([
       {
         name: "custom title",
-        widgetConfig: { values: { title: "My Rewards" } },
+        iframeTitle: "My Rewards",
         expected: "My Rewards",
       },
       {
-        name: "missing widgetConfig",
-        widgetConfig: undefined,
-        expected: "widget-type",
-      },
-      {
         name: "omitted title",
-        widgetConfig: { values: {} },
+        iframeTitle: undefined,
         expected: "widget-type",
       },
       {
         name: "empty title",
-        widgetConfig: { values: { title: "" } },
+        iframeTitle: "",
         expected: "widget-type",
       },
       {
         name: "whitespace-only title",
-        widgetConfig: { values: { title: "   " } },
+        iframeTitle: "   ",
         expected: "widget-type",
       },
-    ])("iframe title: $name", async ({ widgetConfig: wc, expected }) => {
+    ])("iframe title: $name", async ({ iframeTitle, expected }) => {
       const config = widgetConfig();
       const titledWidget = new PopupWidget({
         ...config,
-        context: { ...config.context, widgetConfig: wc },
+        iframeTitle,
       });
 
       vi.spyOn(titledWidget, "_initialiseCTA").mockImplementation(() => {});

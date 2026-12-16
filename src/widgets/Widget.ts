@@ -20,6 +20,7 @@ export interface Params {
   errorMessage?: string;
   context: WidgetContext;
   container?: string | HTMLElement | null | undefined;
+  iframeTitle?: string;
 }
 
 export type ProgramLoadEvent = {
@@ -58,6 +59,7 @@ export default abstract class Widget {
   context: WidgetContext;
   npmCdn: string;
   container: string | HTMLElement | undefined | null;
+  iframeTitle?: string;
   loadEventListener: EventListener | null = null;
   protected errorInfo?: {
     rsCode?: string;
@@ -85,6 +87,7 @@ export default abstract class Widget {
     this.analyticsApi = new AnalyticsApi({ domain: params.domain });
     this.context = params.context;
     this.container = params.context?.container || params.container;
+    this.iframeTitle = params.iframeTitle;
   }
 
   /**
@@ -161,13 +164,14 @@ export default abstract class Widget {
     minWidth?: string;
     maxWidth?: string;
     initialHeight?: string | number;
-    title?: string;
   }) {
     const frame = document.createElement("iframe");
     frame["squatchJsApi"] = this;
     frame.id = "squatchFrame";
     frame.width = "100%";
-    frame.title = options?.title?.trim() || this._fallbackTitle();
+    frame.title =
+      (typeof this.iframeTitle === "string" && this.iframeTitle.trim()) ||
+      this._fallbackTitle();
 
     frame.src = "about:blank";
     frame.scrolling = "no";

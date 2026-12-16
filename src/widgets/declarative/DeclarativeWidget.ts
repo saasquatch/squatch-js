@@ -88,6 +88,11 @@ export default abstract class DeclarativeWidget extends HTMLElement {
    */
   loaded: boolean;
 
+  /**
+   * Title to set for the iframe containing the widget
+   */
+  iframeTitle: string | undefined;
+
   constructor() {
     super();
     this.attachShadow({
@@ -199,6 +204,7 @@ export default abstract class DeclarativeWidget extends HTMLElement {
       domain: this.config?.domain || DEFAULT_DOMAIN,
       npmCdn: DEFAULT_NPM_CDN,
       container: this,
+      iframeTitle: this.iframeTitle,
     } as Params;
     if (this.type === "EMBED") {
       return new EmbedWidget(params);
@@ -217,6 +223,7 @@ export default abstract class DeclarativeWidget extends HTMLElement {
     let widgetInstance: EmbedWidget | PopupWidget;
     this.widgetType = this.getAttribute("widget") || undefined;
     this.locale = this.getAttribute("locale") || this.locale;
+    this.iframeTitle = this.getAttribute("iframe-title") || undefined;
     const widgetType = this.getWidgetType(this.widgetType);
 
     if (!this.widgetType) throw new Error("No widget has been specified");

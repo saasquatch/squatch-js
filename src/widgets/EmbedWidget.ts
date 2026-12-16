@@ -30,7 +30,6 @@ export default class EmbedWidget extends Widget {
 
   async load() {
     const brandingConfig = this.context.widgetConfig?.values?.brandingConfig;
-    const title = this.context.widgetConfig?.values?.title;
     const hasMintComponents = this.content?.includes("mint-components");
 
     const initialHeight = brandingConfig?.loadingHeight || 500;
@@ -42,7 +41,6 @@ export default class EmbedWidget extends Widget {
       minWidth,
       maxWidth,
       initialHeight,
-      title,
     });
     const element = this._findElement();
 

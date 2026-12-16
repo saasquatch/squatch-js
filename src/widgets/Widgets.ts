@@ -227,6 +227,7 @@ export default class Widgets {
       domain: this.domain,
       npmCdn: this.npmCdn,
       context: context,
+      iframeTitle: config.iframeTitle,
     };
 
     if (opts.widgetUrlMappings) {
